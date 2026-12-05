@@ -46,7 +46,7 @@ export default function Chart({ sessions }: Props) {
         <YAxis tick={{ fontSize: 11 }} />
         <Tooltip
           contentStyle={{ fontSize: 12, borderRadius: 8 }}
-          formatter={(val: number, name: string) => [val, name.toUpperCase()]}
+          formatter={(val, name) => [val, String(name).toUpperCase()]}
         />
         <Line
           type="monotone"
