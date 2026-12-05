@@ -9,7 +9,6 @@ export default function SesiTryOut() {
   const soalList = useTryOutStore((s) => s.soalList)
   const jawabanMap = useTryOutStore((s) => s.jawabanMap)
   const soalAktifIndex = useTryOutStore((s) => s.soalAktifIndex)
-  const sedangBerjalan = useTryOutStore((s) => s.sedangBerjalan)
   const jawab = useTryOutStore((s) => s.jawab)
   const navigasiSoal = useTryOutStore((s) => s.navigasiSoal)
   const submit = useTryOutStore((s) => s.submit)
@@ -17,7 +16,6 @@ export default function SesiTryOut() {
   const submitRef = useRef(submit)
   submitRef.current = submit
 
-  // Guard: jika tidak ada sesi aktif, kembali ke halaman tryout
   useEffect(() => {
     if (soalList.length === 0) {
       navigate('/tryout', { replace: true })
@@ -33,10 +31,6 @@ export default function SesiTryOut() {
   function handleSubmit() {
     const session = submitRef.current()
     navigate(`/tryout/hasil/${session.id}`, { replace: true })
-  }
-
-  function handleWaktuHabis() {
-    handleSubmit()
   }
 
   function konfirmasiSubmit() {
@@ -55,7 +49,7 @@ export default function SesiTryOut() {
           <span className="font-semibold text-gray-800">{soalAktifIndex + 1}</span>
           <span className="text-gray-400"> / {soalList.length}</span>
         </div>
-        <Timer onHabis={handleWaktuHabis} />
+        <Timer />
         <button
           onClick={konfirmasiSubmit}
           className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold rounded-lg transition-colors"

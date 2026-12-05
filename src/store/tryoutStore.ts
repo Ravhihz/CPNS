@@ -17,8 +17,8 @@ interface TryOutStore {
   soalList: ActiveSoal[]
   jawabanMap: Record<string, number | null>
   soalAktifIndex: number
-  waktuTersisa: number
-  durasiMaksimal: number
+  waktuBerjalan: number   // detik sejak mulai (naik)
+  referensiDurasi: number // referensi waktu standar ujian (misal 100 menit)
   sedangBerjalan: boolean
 
   // Actions
@@ -26,7 +26,7 @@ interface TryOutStore {
     mode: TryOutMode
     topikId?: string
     soalList: ActiveSoal[]
-    durasi: number
+    referensiDurasi: number
   }) => void
   jawab: (soalId: string, opsiIndex: number) => void
   navigasiSoal: (index: number) => void
@@ -42,15 +42,15 @@ const initialState = {
   soalList: [],
   jawabanMap: {},
   soalAktifIndex: 0,
-  waktuTersisa: 0,
-  durasiMaksimal: 0,
+  waktuBerjalan: 0,
+  referensiDurasi: 0,
   sedangBerjalan: false,
 }
 
 export const useTryOutStore = create<TryOutStore>((set, get) => ({
   ...initialState,
 
-  mulai: ({ mode, topikId, soalList, durasi }) => {
+  mulai: ({ mode, topikId, soalList, referensiDurasi }) => {
     const jawabanMap: Record<string, number | null> = {}
     for (const s of soalList) {
       jawabanMap[s.id] = null
@@ -62,8 +62,8 @@ export const useTryOutStore = create<TryOutStore>((set, get) => ({
       soalList,
       jawabanMap,
       soalAktifIndex: 0,
-      waktuTersisa: durasi,
-      durasiMaksimal: durasi,
+      waktuBerjalan: 0,
+      referensiDurasi,
       sedangBerjalan: true,
     })
   },
@@ -80,8 +80,8 @@ export const useTryOutStore = create<TryOutStore>((set, get) => ({
 
   tickTimer: () =>
     set((state) => {
-      if (!state.sedangBerjalan || state.waktuTersisa <= 0) return state
-      return { waktuTersisa: state.waktuTersisa - 1 }
+      if (!state.sedangBerjalan) return state
+      return { waktuBerjalan: state.waktuBerjalan + 1 }
     }),
 
   submit: () => {
@@ -92,8 +92,8 @@ export const useTryOutStore = create<TryOutStore>((set, get) => ({
       topikId,
       soalList,
       jawabanMap,
-      durasiMaksimal,
-      waktuTersisa,
+      waktuBerjalan,
+      referensiDurasi,
     } = state
 
     const soalResults: SoalResult[] = soalList.map((s) => {
@@ -125,8 +125,8 @@ export const useTryOutStore = create<TryOutStore>((set, get) => ({
       tanggal: new Date().toISOString(),
       mode: mode!,
       topik: topikId ?? undefined,
-      durasi,
-      durasiMaksimal,
+      durasi: waktuBerjalan,
+      durasiMaksimal: referensiDurasi,
       soal: soalResults,
       skor,
       passingStatus,

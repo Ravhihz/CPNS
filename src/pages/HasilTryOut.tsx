@@ -35,10 +35,37 @@ export default function HasilTryOut() {
         </h1>
         <p className="text-sm text-gray-500">
           {session.mode === 'full' ? 'Full SKD' : `Per Topik · ${session.topik ?? ''}`}
-          {' · '}
-          {formatDurasi(session.durasi)} dikerjakan
         </p>
-        <div className="mt-4 inline-block">
+
+        {/* Waktu pengerjaan vs referensi */}
+        <div className="mt-4 inline-flex items-center gap-3 bg-gray-50 border border-gray-200 rounded-xl px-5 py-3">
+          <div className="text-center">
+            <p className="text-xl font-bold font-mono text-gray-800">{formatDurasi(session.durasi)}</p>
+            <p className="text-xs text-gray-500">Waktu kamu</p>
+          </div>
+          {session.durasiMaksimal > 0 && (
+            <>
+              <span className="text-gray-300 text-lg">vs</span>
+              <div className="text-center">
+                <p className="text-xl font-bold font-mono text-gray-400">{formatDurasi(session.durasiMaksimal)}</p>
+                <p className="text-xs text-gray-400">Standar ujian</p>
+              </div>
+              <div className="text-center">
+                {session.durasi <= session.durasiMaksimal ? (
+                  <span className="inline-block bg-green-100 text-green-700 text-xs font-semibold px-2 py-1 rounded-full">
+                    ✓ Dalam waktu
+                  </span>
+                ) : (
+                  <span className="inline-block bg-orange-100 text-orange-700 text-xs font-semibold px-2 py-1 rounded-full">
+                    +{formatDurasi(session.durasi - session.durasiMaksimal)} overtime
+                  </span>
+                )}
+              </div>
+            </>
+          )}
+        </div>
+
+        <div className="mt-4">
           <div className="text-4xl font-bold text-blue-600">{skor.total}</div>
           <div className="text-sm text-gray-500">Total Skor</div>
         </div>

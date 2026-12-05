@@ -25,10 +25,10 @@ export default function TryOut() {
         const topik = topics.find((t) => t.id === topikDipilih)
         if (!topik) return
         const soalList = await getSoalFromTopik(topik, SOAL_PER_TOPIK)
-        mulai({ mode: 'per-topik', topikId: topikDipilih, soalList, durasi: DURASI_PER_TOPIK })
+        mulai({ mode: 'per-topik', topikId: topikDipilih, soalList, referensiDurasi: DURASI_PER_TOPIK })
       } else {
         const soalList = await getSoalFullSKD(topicsData as Topic[])
-        mulai({ mode: 'full', soalList, durasi: DURASI_FULL })
+        mulai({ mode: 'full', soalList, referensiDurasi: DURASI_FULL })
       }
       navigate('/tryout/sesi')
     } finally {
