@@ -1,0 +1,175 @@
+{
+  "id": "berhitung",
+  "teori": [
+    {
+      "judul": "Operasi Dasar & Urutan",
+      "isi": "Urutan operasi (KBKPKT):\n1. Kurung\n2. Bilangan Berpangkat\n3. Kali dan Bagi (kiri ke kanan)\n4. Plus dan Kurang (kiri ke kanan)\n\nContoh: 3 + 4 × 2 = 3 + 8 = 11 (bukan 14)"
+    },
+    {
+      "judul": "Rumus Cepat Persen",
+      "isi": "• a% dari b = (a × b) / 100\n• Diskon p% dari harga H = H × (1 - p/100)\n• Naik p% dari H = H × (1 + p/100)\n• Persen perubahan = (selisih / nilai awal) × 100%"
+    },
+    {
+      "judul": "Rumus Cepat Rata-rata",
+      "isi": "• Rata-rata = Jumlah semua / Banyak data\n• Jika rata-rata n data = R, tambah satu data baru x:\n  Rata-rata baru = (n×R + x) / (n+1)\n• Rata-rata tertimbang: jumlah (bobot × nilai) / jumlah bobot"
+    },
+    {
+      "judul": "KPK dan FPB",
+      "isi": "• FPB: faktor persekutuan terbesar (gunakan pohon faktor, ambil pangkat TERKECIL)\n• KPK: kelipatan persekutuan terkecil (ambil pangkat TERBESAR)\n• FPB berguna untuk: membagi rata, memotong\n• KPK berguna untuk: jadwal berulang, pelat bertemu"
+    }
+  ],
+  "tips": [
+    "Perkirakan dulu (estimasi) sebelum hitung detail — saring opsi yang tidak masuk akal",
+    "Persen: 10% = bagi 10, 5% = setengah dari 10%, 1% = bagi 100",
+    "Perkalian cepat: 15×15=225, 25×25=625, pola n5×n5=(n×(n+1))25",
+    "Pecahan: samakan penyebut sebelum tambah/kurang",
+    "Bilangan prima di bawah 50: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47"
+  ],
+  "jebakanUmum": [
+    "Salah urutan operasi (tidak memprioritaskan perkalian)",
+    "Lupa mengubah persen ke desimal sebelum dikalikan",
+    "Salah membaca soal: 'lebih dari' vs 'sama dengan'"
+  ],
+  "contohSoal": [
+    {
+      "soal": "Sebuah toko memberi diskon 20% untuk harga Rp 150.000. Harga setelah diskon adalah...",
+      "opsi": ["A. Rp 100.000", "B. Rp 110.000", "C. Rp 120.000", "D. Rp 125.000", "E. Rp 130.000"],
+      "jawaban": 2,
+      "pembahasan": "Diskon = 20% × 150.000 = 30.000. Harga akhir = 150.000 - 30.000 = 120.000. Atau: 150.000 × 0,8 = 120.000. Jawaban: C."
+    },
+    {
+      "soal": "Rata-rata nilai 5 siswa = 70. Satu siswa baru masuk dengan nilai 88. Rata-rata baru adalah...",
+      "opsi": ["A. 72", "B. 73", "C. 74", "D. 75", "E. 76"],
+      "jawaban": 1,
+      "pembahasan": "Total 5 siswa = 5 × 70 = 350. Total 6 siswa = 350 + 88 = 438. Rata-rata baru = 438 / 6 = 73. Jawaban: B."
+    },
+    {
+      "soal": "Lampu A menyala setiap 4 jam, lampu B setiap 6 jam. Keduanya menyala pukul 06.00. Kapan keduanya menyala bersamaan lagi?",
+      "opsi": ["A. Pukul 10.00", "B. Pukul 12.00", "C. Pukul 14.00", "D. Pukul 16.00", "E. Pukul 18.00"],
+      "jawaban": 3,
+      "pembahasan": "KPK(4,6) = 12 jam. 06.00 + 12 jam = 18.00. Jawaban: E."
+    }
+  ],
+  "bankSoal": [
+    {
+      "id": "ber-001",
+      "soal": "Hasil dari 24 + 8 × 3 - 6 ÷ 2 adalah...",
+      "opsi": ["A. 42", "B. 45", "C. 48", "D. 51", "E. 54"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Urutan: 8×3=24, 6÷2=3. Lalu 24+24-3=45. Jawaban: B."
+    },
+    {
+      "id": "ber-002",
+      "soal": "Harga baju Rp 200.000 naik 15%. Harga baru adalah...",
+      "opsi": ["A. Rp 215.000", "B. Rp 220.000", "C. Rp 225.000", "D. Rp 230.000", "E. Rp 235.000"],
+      "jawaban": 3,
+      "tingkat": "mudah",
+      "pembahasan": "Kenaikan = 15% × 200.000 = 30.000. Harga baru = 200.000 + 30.000 = 230.000. Jawaban: D."
+    },
+    {
+      "id": "ber-003",
+      "soal": "FPB dari 48 dan 72 adalah...",
+      "opsi": ["A. 12", "B. 18", "C. 24", "D. 36", "E. 48"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "48 = 2⁴×3, 72 = 2³×3². FPB = 2³×3 = 24. Jawaban: C."
+    },
+    {
+      "id": "ber-004",
+      "soal": "Jika 3/5 dari suatu bilangan = 48, bilangan tersebut adalah...",
+      "opsi": ["A. 60", "B. 70", "C. 75", "D. 80", "E. 85"],
+      "jawaban": 3,
+      "tingkat": "mudah",
+      "pembahasan": "x × 3/5 = 48 → x = 48 × 5/3 = 80. Jawaban: D."
+    },
+    {
+      "id": "ber-005",
+      "soal": "Rata-rata 4 bilangan = 25. Jika bilangan kelima ditambahkan dan rata-rata menjadi 27, bilangan kelima adalah...",
+      "opsi": ["A. 30", "B. 33", "C. 35", "D. 37", "E. 40"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Total 4 bilangan = 100. Total 5 bilangan = 27×5=135. Bilangan kelima = 135-100 = 35. Jawaban: C."
+    },
+    {
+      "id": "ber-006",
+      "soal": "Sebuah pekerjaan dapat diselesaikan A dalam 10 hari, B dalam 15 hari. Bersama-sama mereka menyelesaikan dalam...",
+      "opsi": ["A. 4 hari", "B. 5 hari", "C. 6 hari", "D. 7 hari", "E. 8 hari"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Kapasitas A = 1/10, B = 1/15 per hari. Bersama = 1/10 + 1/15 = 3/30 + 2/30 = 5/30 = 1/6. Selesai dalam 6 hari. Jawaban: C."
+    },
+    {
+      "id": "ber-007",
+      "soal": "Sebuah mobil menempuh 240 km dalam 4 jam. Kecepatan rata-ratanya adalah...",
+      "opsi": ["A. 50 km/jam", "B. 55 km/jam", "C. 60 km/jam", "D. 65 km/jam", "E. 70 km/jam"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Kecepatan = jarak/waktu = 240/4 = 60 km/jam. Jawaban: C."
+    },
+    {
+      "id": "ber-008",
+      "soal": "Berapa persen 45 dari 180?",
+      "opsi": ["A. 20%", "B. 22%", "C. 25%", "D. 28%", "E. 30%"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "45/180 × 100% = 25%. Jawaban: C."
+    },
+    {
+      "id": "ber-009",
+      "soal": "KPK dari 12, 18, dan 24 adalah...",
+      "opsi": ["A. 48", "B. 60", "C. 72", "D. 84", "E. 96"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "12=2²×3, 18=2×3², 24=2³×3. KPK=2³×3²=8×9=72. Jawaban: C."
+    },
+    {
+      "id": "ber-010",
+      "soal": "Jika x/3 + 7 = 15, nilai x adalah...",
+      "opsi": ["A. 18", "B. 21", "C. 24", "D. 27", "E. 30"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "x/3 = 15 - 7 = 8. x = 8 × 3 = 24. Jawaban: C."
+    },
+    {
+      "id": "ber-011",
+      "soal": "Harga beli Rp 800.000, dijual Rp 1.000.000. Persentase keuntungan adalah...",
+      "opsi": ["A. 20%", "B. 22%", "C. 25%", "D. 28%", "E. 30%"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Untung = 200.000. % untung = 200.000/800.000 × 100% = 25%. Jawaban: C."
+    },
+    {
+      "id": "ber-012",
+      "soal": "Jika 2 pekerja menyelesaikan pekerjaan dalam 8 hari, berapa hari 4 pekerja menyelesaikannya?",
+      "opsi": ["A. 2 hari", "B. 3 hari", "C. 4 hari", "D. 5 hari", "E. 6 hari"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Berbanding terbalik: 2×8 = 4×x. x = 16/4 = 4 hari. Jawaban: C."
+    },
+    {
+      "id": "ber-013",
+      "soal": "Nilai rata-rata ulangan Matematika 30 siswa = 65. Nilai rata-rata 10 siswa terbaik = 85. Nilai rata-rata 20 siswa sisanya adalah...",
+      "opsi": ["A. 50", "B. 52", "C. 55", "D. 58", "E. 60"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Total semua = 30×65=1950. Total 10 terbaik = 10×85=850. Total 20 sisanya = 1950-850=1100. Rata-rata = 1100/20 = 55. Jawaban: C."
+    },
+    {
+      "id": "ber-014",
+      "soal": "Sebuah tangki berisi 3/4 penuh air. Setelah diambil 60 liter, tangki tersisa 1/2 penuh. Kapasitas tangki adalah...",
+      "opsi": ["A. 180 liter", "B. 200 liter", "C. 220 liter", "D. 240 liter", "E. 260 liter"],
+      "jawaban": 3,
+      "tingkat": "sedang",
+      "pembahasan": "3/4 - 1/2 = 1/4 kapasitas = 60 liter. Kapasitas = 60 × 4 = 240 liter. Jawaban: D."
+    },
+    {
+      "id": "ber-015",
+      "soal": "Sebuah toko menjual 2 jenis barang. Barang A = Rp 15.000, Barang B = Rp 25.000. Terjual 50 barang A dan 30 barang B. Total pendapatan adalah...",
+      "opsi": ["A. Rp 1.350.000", "B. Rp 1.400.000", "C. Rp 1.450.000", "D. Rp 1.500.000", "E. Rp 1.550.000"],
+      "jawaban": 3,
+      "tingkat": "mudah",
+      "pembahasan": "Total = (50×15.000) + (30×25.000) = 750.000 + 750.000 = 1.500.000. Jawaban: D."
+    }
+  ]
+}

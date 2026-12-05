@@ -1,0 +1,175 @@
+{
+  "id": "anti-radikal",
+  "teori": [
+    {
+      "judul": "Apa itu Radikalisme?",
+      "isi": "Radikalisme adalah paham yang menginginkan perubahan atau pembaruan sosial dan politik secara drastis dengan menggunakan cara-cara kekerasan atau ekstrem. Dalam konteks NKRI, radikalisme mengancam Pancasila, UUD 1945, dan keutuhan negara."
+    },
+    {
+      "judul": "Ciri-ciri Paham Radikal",
+      "isi": "1. Intoleran terhadap perbedaan\n2. Fanatik berlebihan pada satu ideologi\n3. Eksklusif — menganggap kelompoknya paling benar\n4. Revolusioner — menginginkan perubahan drastis\n5. Menggunakan kekerasan sebagai jalan\n6. Menganggap sistem yang ada perlu dihancurkan\n7. Anti-Pancasila dan NKRI"
+    },
+    {
+      "judul": "Terorisme vs Radikalisme",
+      "isi": "Radikalisme: paham/ideologi yang ekstrem\nTerorisme: tindakan kekerasan untuk menyebarkan ketakutan demi tujuan politik/ideologi\nTerorisme sering merupakan aktualisasi ekstrem dari radikalisme, tapi radikalisme tidak selalu berujung terorisme."
+    },
+    {
+      "judul": "Peran ASN dalam Mencegah Radikalisme",
+      "isi": "• Menolak dan tidak menyebarkan konten/paham radikal\n• Melapor jika menemukan indikasi radikalisme\n• Memperkuat toleransi dan moderasi beragama\n• Tidak mendiskriminasi berdasarkan SARA\n• Memperkuat wawasan kebangsaan di lingkungan kerja\n• Tidak terlibat organisasi yang dilarang negara"
+    }
+  ],
+  "tips": [
+    "Soal anti-radikal sering berupa studi kasus — pilih respons yang paling mendukung toleransi dan NKRI",
+    "Organisasi terlarang: HTI, JI, dan sejenisnya — ASN dilarang berafiliasi",
+    "BNPT = Badan Nasional Penanggulangan Terorisme",
+    "Moderasi beragama bukan berarti tidak taat agama, tapi beragama dengan toleran",
+    "Respons terbaik terhadap provokasi SARA: klarifikasi fakta, jangan ikut emosi"
+  ],
+  "jebakanUmum": [
+    "Memilih tindakan yang terlalu reaktif (langsung melawan secara fisik) alih-alih jalur hukum",
+    "Bingung antara kritis terhadap pemerintah (wajar dalam demokrasi) vs anti-NKRI (radikal)",
+    "Menganggap semua kritik sebagai radikal"
+  ],
+  "contohSoal": [
+    {
+      "soal": "Rekan kerja Anda menyebarkan konten yang mengajak mengganti Pancasila dengan ideologi lain. Respons paling tepat sebagai ASN adalah...",
+      "opsi": ["A. Ikut menyebarkan jika isinya benar", "B. Diam saja karena itu urusan pribadi", "C. Melaporkan ke atasan dan aparat berwenang", "D. Menegur di media sosial secara publik", "E. Langsung mengkonfrontasi secara fisik"],
+      "jawaban": 2,
+      "pembahasan": "Menyebarkan anti-Pancasila adalah tindakan radikal. ASN wajib melaporkan ke atasan/aparat. Jalur hukum adalah respons yang tepat. Jawaban: C."
+    },
+    {
+      "soal": "Yang BUKAN merupakan ciri paham radikal adalah...",
+      "opsi": ["A. Intoleran terhadap perbedaan", "B. Eksklusif dan merasa paling benar", "C. Menerima perbedaan pendapat dengan lapang dada", "D. Menginginkan perubahan dengan kekerasan", "E. Anti terhadap sistem demokrasi"],
+      "jawaban": 2,
+      "pembahasan": "Menerima perbedaan pendapat dengan lapang dada adalah ciri toleransi, bukan radikalisme. Jawaban: C."
+    },
+    {
+      "soal": "Lembaga pemerintah yang bertugas menanggulangi terorisme di Indonesia adalah...",
+      "opsi": ["A. KPK", "B. BNPT", "C. BIN", "D. Polri", "E. TNI"],
+      "jawaban": 1,
+      "pembahasan": "BNPT (Badan Nasional Penanggulangan Terorisme) adalah lembaga khusus yang bertugas mencegah dan menanggulangi terorisme. Jawaban: B."
+    }
+  ],
+  "bankSoal": [
+    {
+      "id": "ar-001",
+      "soal": "Sikap seorang ASN yang paling tepat ketika menemukan informasi provokasi SARA di grup WhatsApp kantor adalah...",
+      "opsi": ["A. Forward ke grup lain agar lebih banyak yang tahu", "B. Diam dan tidak merespons", "C. Klarifikasi dengan fakta dan ajak anggota grup untuk tidak menyebarkan", "D. Keluar dari grup", "E. Blokir pengirimnya"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Klarifikasi dengan fakta dan imbauan tidak menyebar adalah respons proaktif yang tepat — mencegah penyebaran dan menjaga kondusivitas. Jawaban: C."
+    },
+    {
+      "id": "ar-002",
+      "soal": "Radikalisme paling efektif dicegah dengan...",
+      "opsi": ["A. Melarang semua kegiatan keagamaan", "B. Memperkuat pendidikan wawasan kebangsaan dan toleransi", "C. Menutup akses internet", "D. Hukuman mati bagi semua pelaku", "E. Isolasi komunitas tertentu"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Pencegahan jangka panjang radikalisme adalah melalui pendidikan, wawasan kebangsaan, dan penguatan toleransi. Jawaban: B."
+    },
+    {
+      "id": "ar-003",
+      "soal": "Organisasi yang dilarang di Indonesia karena dianggap anti-Pancasila adalah...",
+      "opsi": ["A. NU", "B. Muhammadiyah", "C. HTI (Hizbut Tahrir Indonesia)", "D. PGRI", "E. IDI"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "HTI dibubarkan pemerintah pada 2017 karena dianggap bertentangan dengan Pancasila dan NKRI. Jawaban: C."
+    },
+    {
+      "id": "ar-004",
+      "soal": "ASN yang terbukti berafiliasi dengan organisasi terlarang dapat dikenai sanksi berupa...",
+      "opsi": ["A. Teguran lisan saja", "B. Pemindahan tugas", "C. Pemberhentian tidak hormat", "D. Pemotongan gaji", "E. Skorsing sementara"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Berdasarkan PP tentang disiplin PNS, afiliasi dengan ormas terlarang dapat berujung pemberhentian tidak hormat. Jawaban: C."
+    },
+    {
+      "id": "ar-005",
+      "soal": "Moderasi beragama artinya...",
+      "opsi": ["A. Tidak menjalankan agama secara penuh", "B. Mencampur adukkan semua agama", "C. Beragama dengan toleran, menghormati perbedaan, dan menjauhi ekstremisme", "D. Menyamakan semua agama", "E. Tidak peduli dengan agama lain"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Moderasi beragama = beragama dengan seimbang: taat tapi toleran, tidak ekstrem. Jawaban: C."
+    },
+    {
+      "id": "ar-006",
+      "soal": "Seseorang yang melakukan bom bunuh diri atas nama agama termasuk dalam kategori...",
+      "opsi": ["A. Pahlawan agama", "B. Teroris", "C. Mujahid", "D. Aktivis", "E. Revolusioner"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Bom bunuh diri untuk menyebarkan ketakutan demi tujuan ideologi adalah terorisme — tindakan kriminal yang bertentangan dengan semua agama dan hukum. Jawaban: B."
+    },
+    {
+      "id": "ar-007",
+      "soal": "Mana yang BUKAN merupakan upaya deradikalisasi?",
+      "opsi": ["A. Pembinaan narapidana terorisme", "B. Program pendidikan toleransi", "C. Isolasi mantan teroris dari masyarakat selamanya", "D. Reintegrasi sosial mantan teroris", "E. Kontra-narasi di media sosial"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Isolasi selamanya bukan deradikalisasi — deradikalisasi bertujuan mengubah pemikiran dan reintegrasi ke masyarakat. Jawaban: C."
+    },
+    {
+      "id": "ar-008",
+      "soal": "Seorang pemuda diajak bergabung kelompok yang mengklaim ingin mendirikan 'khilafah' menggantikan NKRI. Respons terbaik adalah...",
+      "opsi": ["A. Bergabung jika ajarannya terasa benar", "B. Menolak dan melaporkan ke aparat", "C. Mencari informasi lebih lanjut dulu sebelum bergabung", "D. Diam dan tidak merespons", "E. Ajak teman-teman bergabung"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Menolak dan melapor adalah respons yang tepat. Kelompok yang ingin mengganti NKRI adalah kelompok radikal yang dilarang. Jawaban: B."
+    },
+    {
+      "id": "ar-009",
+      "soal": "Perbedaan antara kritis dan radikal adalah...",
+      "opsi": ["A. Tidak ada perbedaan, keduanya sama", "B. Kritis menggunakan cara konstitusional, radikal menggunakan cara destruktif", "C. Kritis adalah radikal yang lebih halus", "D. Radikal lebih cerdas dari kritis", "E. Kritis hanya boleh dilakukan pejabat"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Kritis = menyampaikan pendapat/koreksi melalui jalur konstitusional (demokrasi). Radikal = menginginkan perubahan dengan cara destruktif/kekerasan. Jawaban: B."
+    },
+    {
+      "id": "ar-010",
+      "soal": "Strategi pencegahan radikalisme yang dilakukan BNPT disebut...",
+      "opsi": ["A. Kontra-terorisme", "B. Deradikalisasi", "C. Kontra-radikalisasi", "D. Reintegrasi", "E. Preventif-represif"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "BNPT melakukan deradikalisasi (untuk yang sudah terpapar) dan kontra-radikalisasi (untuk pencegahan). Jawaban: B."
+    },
+    {
+      "id": "ar-011",
+      "soal": "Sebagai ASN, Anda menemukan rekan menyimpan dokumen propaganda organisasi terlarang. Yang paling tepat dilakukan adalah...",
+      "opsi": ["A. Langsung merebut dokumennya", "B. Pura-pura tidak tahu", "C. Melaporkan ke atasan dengan bukti yang ada", "D. Membahas di grup kantor", "E. Konfrontasi langsung di depan umum"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Melapor ke atasan dengan bukti adalah jalur yang tepat — profesional dan sesuai prosedur. Jawaban: C."
+    },
+    {
+      "id": "ar-012",
+      "soal": "Paham yang menganggap satu kelompok agama berhak mendominasi kelompok lain disebut...",
+      "opsi": ["A. Pluralisme", "B. Sekularisme", "C. Ekstremisme agama", "D. Nasionalisme", "E. Liberalisme"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Ekstremisme agama adalah paham yang menggunakan agama untuk mendominasi atau mengancam kelompok lain — bertentangan dengan Pancasila. Jawaban: C."
+    },
+    {
+      "id": "ar-013",
+      "soal": "Indonesia menganut asas toleransi beragama yang tercermin dalam sila...",
+      "opsi": ["A. Sila 1 saja", "B. Sila 2 dan 3", "C. Sila 1 dan 3", "D. Semua sila", "E. Sila 5 saja"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Sila 1 (Ketuhanan) mengakui semua agama; Sila 3 (Persatuan) menjamin persatuan dalam keberagaman agama. Jawaban: C."
+    },
+    {
+      "id": "ar-014",
+      "soal": "Seseorang baru saja keluar dari penjara karena kasus terorisme. Sebagai ASN di lingkungan tempat tinggalnya, sikap terbaik adalah...",
+      "opsi": ["A. Mengucilkannya dari masyarakat", "B. Memusuhi dan waspada berlebihan", "C. Mendukung program reintegrasi dan memantau perkembangannya", "D. Pindah dari lingkungan tersebut", "E. Mengabaikannya"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Reintegrasi sosial adalah bagian dari deradikalisasi. Mendukung proses ini sambil tetap waspada adalah sikap yang tepat. Jawaban: C."
+    },
+    {
+      "id": "ar-015",
+      "soal": "Konten di media sosial yang paling berpotensi mendorong radikalisme adalah...",
+      "opsi": ["A. Konten edukasi tentang sejarah Indonesia", "B. Konten yang mempertentangkan suku dan agama secara negatif", "C. Konten masak-memasak", "D. Konten hiburan", "E. Konten olahraga"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Konten yang mempertentangkan SARA (suku, agama, ras, antargolongan) secara negatif dapat memicu kebencian dan radikalisme. Jawaban: B."
+    }
+  ]
+}

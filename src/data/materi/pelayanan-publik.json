@@ -1,0 +1,175 @@
+{
+  "id": "pelayanan-publik",
+  "teori": [
+    {
+      "judul": "Pengertian Pelayanan Publik",
+      "isi": "Pelayanan publik adalah kegiatan atau rangkaian kegiatan dalam rangka pemenuhan kebutuhan pelayanan sesuai peraturan perundang-undangan bagi setiap warga negara atas barang, jasa, dan/atau pelayanan administratif yang disediakan penyelenggara pelayanan publik (UU No. 25 Tahun 2009)."
+    },
+    {
+      "judul": "Prinsip-Prinsip Pelayanan Publik",
+      "isi": "1. Kesederhanaan: prosedur tidak berbelit-belit\n2. Kejelasan: persyaratan, biaya, dan waktu jelas\n3. Kepastian waktu: selesai sesuai standar waktu\n4. Akurasi: produk pelayanan benar dan sah\n5. Keamanan: proses dan produk aman\n6. Tanggung jawab: ada pejabat yang bertanggung jawab\n7. Kelengkapan sarana dan prasarana\n8. Kemudahan akses: lokasi mudah dijangkau\n9. Kedisiplinan, kesopanan, keramahan\n10. Kenyamanan: lingkungan bersih dan teratur"
+    },
+    {
+      "judul": "ASN dan Pelayanan Prima",
+      "isi": "Pelayanan prima (service excellence) = layanan yang melampaui ekspektasi masyarakat.\n\nUnsur pelayanan prima:\n• Attitude: sikap ramah, sopan, profesional\n• Attention: perhatian penuh terhadap kebutuhan\n• Action: tindakan nyata membantu\n• Ability: kompetensi yang memadai\n• Appearance: penampilan yang rapi\n• Accountability: tanggung jawab atas hasil"
+    },
+    {
+      "judul": "Penanganan Keluhan",
+      "isi": "Keluhan warga = informasi berharga untuk perbaikan layanan.\n\nLangkah penanganan:\n1. Dengarkan dengan sabar dan empati\n2. Minta maaf atas ketidaknyamanan\n3. Identifikasi akar masalah\n4. Berikan solusi atau eskalasi jika perlu\n5. Tindak lanjuti dan pastikan terselesaikan\n6. Jadikan umpan balik untuk perbaikan sistem"
+    }
+  ],
+  "tips": [
+    "Pilih respons yang paling mengutamakan kebutuhan masyarakat, bukan kemudahan ASN",
+    "Keluhan warga = kesempatan memperbaiki layanan, bukan ancaman",
+    "Respons terbaik biasanya yang proaktif, empatik, dan solutif",
+    "Hindari pilihan yang birokratis berlebihan atau melempar tanggung jawab",
+    "UU Pelayanan Publik No. 25 Tahun 2009 — hafal angkanya untuk soal pengetahuan"
+  ],
+  "jebakanUmum": [
+    "Memilih prosedur yang 'lebih aman' untuk ASN tapi lebih menyulitkan warga",
+    "Mengira menunda = netral (biasanya berbobot rendah di TKP)",
+    "Bingung antara melayani sesuai aturan (perlu) vs kaku berlebihan (salah)"
+  ],
+  "contohSoal": [
+    {
+      "soal": "Seorang warga datang dengan berkas tidak lengkap. Respons pelayanan yang paling tepat adalah...",
+      "opsi": ["A. Langsung menolak tanpa penjelasan", "B. Menerima berkas, lalu memberitahu kekurangannya nanti", "C. Menjelaskan kekurangan berkas dengan ramah dan memberi panduan apa yang harus dilengkapi", "D. Menyuruh warga kembali besok", "E. Diam dan menunggu warga bertanya sendiri"],
+      "jawaban": 2,
+      "pembahasan": "Menjelaskan dengan ramah dan memberikan panduan adalah bentuk pelayanan prima yang membantu warga. Jawaban: C."
+    },
+    {
+      "soal": "Warga mengajukan keluhan tentang lamanya proses pengurusan dokumen. Respons terbaik sebagai ASN adalah...",
+      "opsi": ["A. Meminta warga bersabar saja", "B. Menyalahkan sistem yang ada", "C. Mendengarkan, meminta maaf, dan menjelaskan prosesnya sambil mencari solusi percepatan", "D. Mengabaikan keluhan tersebut", "E. Menyuruh warga menulis keluhan formal terlebih dahulu"],
+      "jawaban": 2,
+      "pembahasan": "Mendengarkan, meminta maaf, dan mencari solusi adalah respons pelayanan prima yang empatik dan solutif. Jawaban: C."
+    },
+    {
+      "soal": "Undang-Undang tentang Pelayanan Publik yang berlaku di Indonesia adalah...",
+      "opsi": ["A. UU No. 5 Tahun 2014", "B. UU No. 25 Tahun 2009", "C. UU No. 30 Tahun 2014", "D. UU No. 43 Tahun 1999", "E. UU No. 32 Tahun 2004"],
+      "jawaban": 1,
+      "pembahasan": "UU No. 25 Tahun 2009 tentang Pelayanan Publik. Jawaban: B."
+    }
+  ],
+  "bankSoal": [
+    {
+      "id": "pp-001",
+      "soal": "Prinsip pelayanan publik yang menjamin warga mendapat kepastian kapan proses selesai adalah...",
+      "opsi": ["A. Kesederhanaan", "B. Kepastian waktu", "C. Akurasi", "D. Keamanan", "E. Kenyamanan"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Kepastian waktu berarti pelayanan diselesaikan sesuai standar waktu yang telah ditetapkan. Jawaban: B."
+    },
+    {
+      "id": "pp-002",
+      "soal": "Seorang warga marah-marah di loket karena antreannya sudah sangat lama. Respons terbaik petugas adalah...",
+      "opsi": ["A. Ikut emosi dan meminta warga tenang dengan tegas", "B. Memanggil satpam untuk mengamankan warga", "C. Minta maaf, dengarkan keluhannya, dan berupaya mempercepat prosesnya", "D. Mengabaikan dan terus melayani warga lain", "E. Meminta warga mengisi formulir keluhan terlebih dahulu"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Empati, permohonan maaf, dan upaya nyata adalah respons pelayanan prima yang tepat untuk situasi ini. Jawaban: C."
+    },
+    {
+      "id": "pp-003",
+      "soal": "Standar pelayanan minimal yang harus dipublikasikan instansi pemerintah meliputi...",
+      "opsi": ["A. Nama pegawai saja", "B. Persyaratan, prosedur, waktu, biaya, dan produk layanan", "C. Hanya biaya layanan", "D. Hanya jam operasional", "E. Hanya nama pejabat yang bertanggung jawab"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Standar pelayanan harus memuat persyaratan, prosedur, waktu, biaya, dan produk layanan agar warga tahu apa yang bisa diharapkan. Jawaban: B."
+    },
+    {
+      "id": "pp-004",
+      "soal": "Seseorang datang ke kantor Anda meminta informasi yang bukan bidang tugas unit Anda. Respons pelayanan yang baik adalah...",
+      "opsi": ["A. Menolak dan meminta pulang", "B. Diam dan tidak merespons", "C. Mengarahkan ke unit/instansi yang tepat disertai informasi kontaknya", "D. Menerima dan menangani sendiri meski tidak tahu", "E. Meminta warga mencari sendiri informasinya"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Mengarahkan ke tempat yang tepat dengan informasi kontak adalah bentuk pelayanan yang tetap membantu meski di luar tugas langsung. Jawaban: C."
+    },
+    {
+      "id": "pp-005",
+      "soal": "Budaya melayani (service mindset) berbeda dari sekedar menjalankan prosedur karena...",
+      "opsi": ["A. Service mindset lebih lambat", "B. Service mindset berorientasi pada kepuasan warga, bukan hanya kepatuhan prosedur", "C. Prosedur lebih penting dari kepuasan", "D. Service mindset mengabaikan aturan", "E. Keduanya sama saja"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Service mindset berarti tujuan akhirnya adalah kepuasan dan terpenuhinya kebutuhan warga, bukan hanya 'sudah mengikuti prosedur'. Jawaban: B."
+    },
+    {
+      "id": "pp-006",
+      "soal": "Warga dengan keterbatasan fisik kesulitan mengakses layanan di lantai 3 yang tidak ada liftnya. Tindakan terbaik ASN...",
+      "opsi": ["A. Meminta warga kembali lain waktu", "B. Meminta warga naik tangga perlahan", "C. Turun menemui warga dan memberikan layanan di tempat yang aksesibel", "D. Meminta rekan untuk menggendong warga", "E. Menyarankan warga mengurus secara online"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Turun menemui warga adalah bentuk pelayanan yang adaptif dan menghargai kebutuhan warga berkebutuhan khusus. Jawaban: C."
+    },
+    {
+      "id": "pp-007",
+      "soal": "Keluhan warga dalam konteks pelayanan publik sebaiknya dipandang sebagai...",
+      "opsi": ["A. Ancaman terhadap ASN", "B. Gangguan yang harus dihindari", "C. Informasi berharga untuk meningkatkan kualitas layanan", "D. Tanda ketidaktahuan warga", "E. Masalah yang diselesaikan secepat mungkin agar tidak menyebar"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Keluhan adalah umpan balik gratis yang membantu mengidentifikasi titik lemah layanan. Jawaban: C."
+    },
+    {
+      "id": "pp-008",
+      "soal": "Transparansi dalam pelayanan publik bertujuan...",
+      "opsi": ["A. Mempersulit akses warga", "B. Membuat warga tahu hak dan prosedur layanan sehingga bisa mengawasi dan berpartisipasi", "C. Mengurangi kerja ASN", "D. Memperlihatkan kehebatan instansi", "E. Mengurangi keluhan"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Transparansi memberdayakan warga untuk mengetahui haknya dan mengawasi kualitas layanan. Jawaban: B."
+    },
+    {
+      "id": "pp-009",
+      "soal": "Inovasi pelayanan publik yang memungkinkan warga mengurus dokumen tanpa harus hadir fisik adalah...",
+      "opsi": ["A. Drive-thru service", "B. Layanan online/digital (e-Government)", "C. Penambahan loket", "D. Perpanjangan jam kerja", "E. Penambahan pegawai"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "E-Government memungkinkan layanan digital yang lebih mudah diakses tanpa kehadiran fisik. Jawaban: B."
+    },
+    {
+      "id": "pp-010",
+      "soal": "ASN yang baik dalam pelayanan publik menganggap warga sebagai...",
+      "opsi": ["A. Beban yang harus dilayani", "B. Orang yang tidak tahu apa-apa", "C. Pemilik negara yang berhak mendapat layanan berkualitas", "D. Objek yang harus diatur", "E. Atasan yang harus selalu dituruti"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Dalam demokrasi, rakyat adalah pemilik negara. ASN adalah pelayan publik yang melayani pemilik negara. Jawaban: C."
+    },
+    {
+      "id": "pp-011",
+      "soal": "Dalam situasi darurat (bencana), pelayanan publik yang prioritas adalah...",
+      "opsi": ["A. Menutup kantor pelayanan", "B. Melanjutkan prosedur normal", "C. Mempercepat layanan yang mendukung penanganan darurat dan mendekatkan layanan ke masyarakat terdampak", "D. Menunggu arahan pusat", "E. Mengalihkan semua layanan ke online"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Situasi darurat membutuhkan adaptasi cepat — percepat layanan kritis dan dekatkan akses ke korban/terdampak. Jawaban: C."
+    },
+    {
+      "id": "pp-012",
+      "soal": "Prinsip 'No Wrong Door' dalam pelayanan publik artinya...",
+      "opsi": ["A. Semua pintu kantor harus selalu terbuka", "B. Warga tidak boleh salah masuk gedung", "C. Warga bisa mendapat arahan ke tempat yang tepat dari pintu manapun, tidak akan dilepas begitu saja", "D. Hanya ada satu jalur masuk", "E. Semua pegawai harus ada di depan pintu"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "No Wrong Door: warga yang datang ke unit yang salah tetap dibantu diarahkan — tidak pernah dikirim pulang tanpa bantuan. Jawaban: C."
+    },
+    {
+      "id": "pp-013",
+      "soal": "Petugas layanan yang sering menunda-nunda pekerjaan warga tanpa alasan jelas melanggar prinsip...",
+      "opsi": ["A. Keamanan", "B. Kepastian waktu dan tanggung jawab", "C. Kenyamanan", "D. Kelengkapan sarana", "E. Kesederhanaan"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Menunda tanpa alasan jelas melanggar prinsip kepastian waktu (tidak ada standar waktu yang dipatuhi) dan tanggung jawab. Jawaban: B."
+    },
+    {
+      "id": "pp-014",
+      "soal": "Pelayanan publik yang baik harus mampu menjangkau warga yang...",
+      "opsi": ["A. Hanya yang tinggal di kota besar", "B. Hanya yang berpendidikan tinggi", "C. Semua lapisan masyarakat termasuk daerah terpencil dan kelompok marginal", "D. Hanya yang membayar pajak", "E. Hanya yang terdaftar di database pemerintah"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Pelayanan publik bersifat universal — menjangkau semua warga tanpa terkecuali termasuk yang terpencil dan marginal. Jawaban: C."
+    },
+    {
+      "id": "pp-015",
+      "soal": "ASN menerima permintaan dari warga untuk mempercepat proses dengan imbalan uang. Respons yang tepat...",
+      "opsi": ["A. Menerima karena gajinya kecil", "B. Mempertimbangkan besar imbalannya dulu", "C. Menolak tegas dan menjelaskan bahwa proses layanan tidak dipungut biaya di luar ketentuan", "D. Menerima tapi tidak memberi tanda terima", "E. Diam dan dianggap tidak ada"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Menerima imbalan di luar ketentuan adalah pungutan liar (pungli). Menolak tegas dan menjelaskan adalah respons berintegritas. Jawaban: C."
+    }
+  ]
+}

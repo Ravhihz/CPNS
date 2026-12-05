@@ -1,0 +1,174 @@
+{
+  "id": "nasionalisme",
+  "teori": [
+    {
+      "judul": "Pengertian Nasionalisme",
+      "isi": "Nasionalisme adalah paham yang menempatkan kesetiaan tertinggi kepada negara dan bangsa. Dalam konteks Indonesia, nasionalisme berlandaskan Pancasila — bukan nasionalisme sempit (chauvinisme), melainkan nasionalisme yang menghargai keberagaman dan kerja sama antarbangsa."
+    },
+    {
+      "judul": "Wujud Nasionalisme ASN",
+      "isi": "Sebagai ASN, wujud nasionalisme meliputi:\n• Mengutamakan kepentingan bangsa di atas golongan\n• Menjaga persatuan dan kesatuan NKRI\n• Menghargai keberagaman (suku, agama, ras, budaya)\n• Menggunakan produk dalam negeri\n• Mengibarkan bendera dan menyanyikan lagu kebangsaan\n• Tidak mendiskriminasi dalam pelayanan publik"
+    },
+    {
+      "judul": "Nasionalisme vs Chauvinisme",
+      "isi": "Nasionalisme sehat: cinta tanah air tanpa merendahkan bangsa lain.\nChauvinisme: menganggap bangsa sendiri superior, merendahkan bangsa lain — BERTENTANGAN dengan nilai Pancasila."
+    },
+    {
+      "judul": "Implementasi Nasionalisme di Lingkungan Kerja",
+      "isi": "• Bekerja dengan integritas untuk kemajuan bangsa\n• Tidak KKN (Korupsi, Kolusi, Nepotisme)\n• Melayani semua warga tanpa pilih kasih\n• Menjaga rahasia negara\n• Mematuhi peraturan perundang-undangan"
+    }
+  ],
+  "tips": [
+    "Soal TWK banyak tentang sikap: pilih jawaban yang 'paling mengutamakan kepentingan bangsa'",
+    "Jika ada pilihan antara kepentingan pribadi vs negara → pilih kepentingan negara",
+    "Jawaban yang baik biasanya mengedepankan musyawarah, persatuan, dan menghargai perbedaan",
+    "Hindari jawaban yang bersifat diskriminatif atau memperkeruh situasi"
+  ],
+  "jebakanUmum": [
+    "Memilih tindakan yang terlalu frontal/konfrontatif padahal ada jalur yang lebih bijak",
+    "Mengabaikan keberagaman demi kesatuan yang dipaksakan",
+    "Bingung antara nasionalisme dan patriotisme (patriotisme lebih ke rasa bangga, nasionalisme lebih ke aksi nyata)"
+  ],
+  "contohSoal": [
+    {
+      "soal": "Sebagai ASN, Anda mengetahui teman sejawat melakukan tindakan KKN. Tindakan yang paling mencerminkan nasionalisme adalah...",
+      "opsi": ["A. Diam saja agar tidak ada konflik", "B. Ikut serta agar tidak tersingkir", "C. Melaporkan ke atasan atau lembaga pengawas", "D. Menegur secara langsung tanpa melaporkan", "E. Pura-pura tidak tahu"],
+      "jawaban": 2,
+      "pembahasan": "Nasionalisme mengutamakan kepentingan negara/bangsa. KKN merugikan negara, sehingga melapor ke atasan/lembaga pengawas adalah tindakan paling nasionalis. Jawaban: C."
+    },
+    {
+      "soal": "Seorang ASN menolak melayani warga yang berbeda agama dengannya. Tindakan ini bertentangan dengan prinsip nasionalisme karena...",
+      "opsi": ["A. Melanggar aturan cuti", "B. Tidak sesuai jabatan", "C. Bertentangan dengan persatuan dan pelayanan tanpa diskriminasi", "D. Melanggar jam kerja", "E. Tidak sopan"],
+      "jawaban": 2,
+      "pembahasan": "Nasionalisme Indonesia menghargai keberagaman agama (sila pertama dan ketiga Pancasila). Diskriminasi berbasis agama bertentangan dengan nilai persatuan. Jawaban: C."
+    },
+    {
+      "soal": "Rekan kerja Anda sering menggunakan waktu kerja untuk kepentingan pribadi. Respons yang paling nasionalis adalah...",
+      "opsi": ["A. Ikut-ikutan saja", "B. Melaporkan langsung ke media", "C. Mengingatkan secara baik-baik bahwa ini merugikan negara", "D. Membiarkan karena bukan urusan Anda", "E. Marah besar di tempat kerja"],
+      "jawaban": 2,
+      "pembahasan": "Mengingatkan dengan cara yang baik adalah tindakan kolaboratif yang menjunjung kepentingan negara. Jawaban: C."
+    }
+  ],
+  "bankSoal": [
+    {
+      "id": "nas-001",
+      "soal": "Prinsip nasionalisme Pancasila berbeda dari nasionalisme sempit karena...",
+      "opsi": ["A. Tidak peduli dengan bangsa lain", "B. Menganggap Indonesia paling unggul", "C. Menghargai keberagaman dan kerja sama antarbangsa", "D. Menolak pengaruh asing sepenuhnya", "E. Mengutamakan suku mayoritas"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Nasionalisme Pancasila bersifat inklusif dan menghargai persaudaraan antarbangsa. Jawaban: C."
+    },
+    {
+      "id": "nas-002",
+      "soal": "Sebagai ASN, cara terbaik mewujudkan nasionalisme dalam pelayanan publik adalah...",
+      "opsi": ["A. Melayani hanya warga satu daerah", "B. Melayani semua warga dengan adil tanpa diskriminasi", "C. Mendahulukan warga yang memberi uang lebih", "D. Melayani sesuai suasana hati", "E. Mengutamakan kenalan sendiri"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Pelayanan tanpa diskriminasi adalah inti nasionalisme dan sila kelima Pancasila (keadilan). Jawaban: B."
+    },
+    {
+      "id": "nas-003",
+      "soal": "Seorang pegawai menolak pekerjaan di daerah terpencil karena tidak mau jauh dari keluarga. Dari perspektif nasionalisme, sikap ini...",
+      "opsi": ["A. Sangat dibenarkan karena keluarga prioritas", "B. Kurang mencerminkan pengabdian kepada negara", "C. Wajar dan tidak masalah", "D. Dianjurkan oleh Pancasila", "E. Tidak ada hubungannya dengan nasionalisme"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Pengabdian kepada negara termasuk kesiapan bertugas di mana pun dibutuhkan negara. Menolak tanpa alasan kuat kurang mencerminkan nasionalisme. Jawaban: B."
+    },
+    {
+      "id": "nas-004",
+      "soal": "Di kantor Anda beredar isu hoaks yang memperkeruh hubungan antar pegawai berbeda suku. Tindakan yang paling mencerminkan nasionalisme adalah...",
+      "opsi": ["A. Ikut menyebarkan berita tersebut", "B. Diam dan tidak peduli", "C. Meluruskan dengan fakta dan mengajak dialog damai", "D. Langsung memarahi yang menyebar", "E. Melapor ke polisi tanpa klarifikasi dulu"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Meluruskan hoaks dengan fakta dan dialog damai menjaga persatuan — inti nasionalisme. Jawaban: C."
+    },
+    {
+      "id": "nas-005",
+      "soal": "Lagu kebangsaan Indonesia Raya diciptakan oleh...",
+      "opsi": ["A. Ismail Marzuki", "B. W.R. Supratman", "C. Cornel Simanjuntak", "D. Kusbini", "E. L. Manik"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Indonesia Raya diciptakan oleh Wage Rudolf Supratman, pertama kali dikumandangkan pada Kongres Pemuda II, 28 Oktober 1928. Jawaban: B."
+    },
+    {
+      "id": "nas-006",
+      "soal": "Sumpah Pemuda 1928 menegaskan satu nusa, satu bangsa, satu bahasa. Relevansinya bagi ASN masa kini adalah...",
+      "opsi": ["A. ASN hanya boleh berbicara Bahasa Indonesia", "B. ASN menjaga persatuan dan tidak memprovokasi perpecahan", "C. ASN wajib tinggal di Jawa", "D. ASN harus dari suku tertentu", "E. ASN tidak boleh bicara bahasa daerah"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Semangat Sumpah Pemuda relevan dalam menjaga persatuan dan menghindari provokasi berbasis SARA. Jawaban: B."
+    },
+    {
+      "id": "nas-007",
+      "soal": "Yang BUKAN merupakan contoh tindakan nasionalis seorang ASN adalah...",
+      "opsi": ["A. Melaporkan penyimpangan anggaran", "B. Melayani masyarakat dengan sepenuh hati", "C. Mendahulukan kepentingan pribadi di atas tugas negara", "D. Menggunakan produk dalam negeri", "E. Menjaga kerahasiaan dokumen negara"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Mendahulukan kepentingan pribadi di atas tugas negara bertentangan dengan nasionalisme. Jawaban: C."
+    },
+    {
+      "id": "nas-008",
+      "soal": "Rasa cinta tanah air yang sehat dan benar adalah...",
+      "opsi": ["A. Menganggap bangsa sendiri paling hebat dan merendahkan bangsa lain", "B. Mencintai tanah air tanpa merendahkan atau mengisolasi diri dari bangsa lain", "C. Menolak semua produk dan budaya asing", "D. Hanya bergaul dengan sesama warga negara Indonesia", "E. Tidak mau belajar dari bangsa lain"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Nasionalisme Pancasila mengajarkan mencintai tanah air sambil tetap menghormati dan berinteraksi dengan bangsa lain. Jawaban: B."
+    },
+    {
+      "id": "nas-009",
+      "soal": "Seorang ASN daerah menerima dana proyek dari pusat. Tindakan nasionalis yang tepat adalah...",
+      "opsi": ["A. Menggunakan sebagian untuk kebutuhan pribadi darurat", "B. Menggunakan sesuai peruntukannya dengan transparan", "C. Membagi sebagian ke keluarga", "D. Menyimpan dulu sebelum digunakan", "E. Mengganti dengan dana sendiri jika kurang"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Penggunaan dana sesuai peruntukan dengan transparan adalah bentuk tanggung jawab kepada negara. Jawaban: B."
+    },
+    {
+      "id": "nas-010",
+      "soal": "Konflik antar kelompok di suatu daerah dapat dicegah dengan...",
+      "opsi": ["A. Memihak kelompok mayoritas", "B. Memperkuat identitas kesukuan masing-masing", "C. Dialog, toleransi, dan penguatan nilai persatuan", "D. Melarang kegiatan kelompok minoritas", "E. Mengabaikan perbedaan dan berpura tidak ada masalah"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Dialog, toleransi, dan penguatan nilai persatuan adalah cara nasionalis yang konstruktif. Jawaban: C."
+    },
+    {
+      "id": "nas-011",
+      "soal": "Hal yang paling mencerminkan nasionalisme seorang pelajar Indonesia adalah...",
+      "opsi": ["A. Menghafal seluruh isi UUD 1945", "B. Belajar sungguh-sungguh untuk memajukan bangsa", "C. Tidak mau belajar hal-hal dari luar negeri", "D. Hanya menonton berita dalam negeri", "E. Menolak berteman dengan WNA"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Belajar sungguh-sungguh untuk memajukan bangsa adalah wujud nasionalisme yang nyata dan konstruktif. Jawaban: B."
+    },
+    {
+      "id": "nas-012",
+      "soal": "Panitia Sembilan yang merumuskan Piagam Jakarta beranggotakan berapa orang?",
+      "opsi": ["A. 7", "B. 9", "C. 11", "D. 13", "E. 17"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Panitia Sembilan terdiri dari 9 orang, diketuai Ir. Soekarno, merumuskan Piagam Jakarta pada 22 Juni 1945. Jawaban: B."
+    },
+    {
+      "id": "nas-013",
+      "soal": "Nasionalisme berlebihan yang menganggap bangsanya paling superior disebut...",
+      "opsi": ["A. Patriotisme", "B. Chauvinisme", "C. Liberalisme", "D. Separatisme", "E. Primordialisme"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Chauvinisme adalah nasionalisme ekstrem yang merendahkan bangsa lain — bertentangan dengan Pancasila. Jawaban: B."
+    },
+    {
+      "id": "nas-014",
+      "soal": "Sebagai ASN, Anda diminta atasan melakukan hal yang merugikan negara. Tindakan yang paling tepat adalah...",
+      "opsi": ["A. Menurut saja karena atasan selalu benar", "B. Menolak dan menjelaskan alasannya secara profesional", "C. Pura-pura tidak mendengar", "D. Melakukannya diam-diam", "E. Resign"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Menolak secara profesional dengan alasan jelas adalah bentuk integritas dan nasionalisme. ASN wajib bekerja sesuai hukum, bukan hanya ikut perintah. Jawaban: B."
+    },
+    {
+      "id": "nas-015",
+      "soal": "Peristiwa yang menjadi tonggak lahirnya nasionalisme Indonesia secara resmi adalah...",
+      "opsi": ["A. Proklamasi 17 Agustus 1945", "B. Sidang BPUPKI pertama", "C. Kongres Pemuda II, 28 Oktober 1928", "D. Kebangkitan Nasional 20 Mei 1908", "E. Pembentukan Partai Nasional Indonesia"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Kongres Pemuda II melahirkan Sumpah Pemuda yang menjadi tonggak kesadaran nasionalisme Indonesia. Jawaban: C."
+    }
+  ]
+}

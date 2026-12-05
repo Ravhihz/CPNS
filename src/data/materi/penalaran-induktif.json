@@ -1,0 +1,171 @@
+{
+  "id": "penalaran-induktif",
+  "teori": [
+    {
+      "judul": "Apa itu Penalaran Induktif?",
+      "isi": "Penalaran induktif adalah proses menarik kesimpulan umum dari sejumlah fakta atau pengamatan khusus. Berbeda dari deduktif (umum → khusus), induktif bergerak dari khusus → umum."
+    },
+    {
+      "judul": "Jenis Soal Penalaran Induktif di SKD",
+      "isi": "1. Deret angka: Temukan pola dan lanjutkan deret\n2. Deret gambar/simbol: Temukan pola visual\n3. Generalisasi: Dari contoh-contoh, tarik kesimpulan umum\n4. Analogi: Terapkan pola hubungan\n5. Sebab-akibat: Identifikasi pola kausalitas"
+    },
+    {
+      "judul": "Pola Deret yang Sering Muncul",
+      "isi": "+n, ×n: 2, 4, 8, 16... (×2)\nSelang-seling: 1, 3, 2, 4, 3, 5... (dua deret tersembunyi)\nFibonacci: 1, 1, 2, 3, 5, 8, 13...\nKuadrat: 1, 4, 9, 16, 25...\nAritmetika bertingkat: 1, 2, 4, 7, 11, 16... (beda: +1, +2, +3, +4...)"
+    }
+  ],
+  "tips": [
+    "Hitung selisih antar suku pertama — jika tidak konstan, hitung selisih dari selisihnya (tingkat 2)",
+    "Jika selisih tidak ketemu, coba rasio (bagi tiap suku dengan suku sebelumnya)",
+    "Deret selang-seling: pisahkan posisi ganjil dan genap menjadi dua deret terpisah",
+    "Untuk generalisasi: cari persamaan dari semua fakta yang diberikan, bukan pengecualian",
+    "Waktu rata-rata 30-45 detik per soal deret angka"
+  ],
+  "jebakanUmum": [
+    "Hanya melihat selisih, tidak memeriksa kemungkinan rasio",
+    "Tidak mempertimbangkan deret selang-seling",
+    "Menyimpulkan terlalu jauh dari fakta yang diberikan"
+  ],
+  "contohSoal": [
+    {
+      "soal": "2, 5, 10, 17, 26, ...",
+      "opsi": ["A. 35", "B. 36", "C. 37", "D. 38", "E. 39"],
+      "jawaban": 2,
+      "pembahasan": "Selisih: 3, 5, 7, 9, 11... (selisih bertambah 2). Suku berikutnya: 26 + 11 = 37. Jawaban: C."
+    },
+    {
+      "soal": "1, 2, 4, 8, 16, ...",
+      "opsi": ["A. 24", "B. 28", "C. 32", "D. 36", "E. 48"],
+      "jawaban": 2,
+      "pembahasan": "Pola rasio ×2: 1×2=2, 2×2=4, 4×2=8, 8×2=16, 16×2=32. Jawaban: C."
+    },
+    {
+      "soal": "3, 5, 4, 6, 5, 7, 6, ...",
+      "opsi": ["A. 7", "B. 8", "C. 9", "D. 10", "E. 11"],
+      "jawaban": 1,
+      "pembahasan": "Deret selang-seling. Posisi ganjil: 3,4,5,6 (+1). Posisi genap: 5,6,7,? (+1) → 8. Jawaban: B."
+    }
+  ],
+  "bankSoal": [
+    {
+      "id": "ind-001",
+      "soal": "4, 9, 16, 25, 36, ...",
+      "opsi": ["A. 42", "B. 45", "C. 47", "D. 49", "E. 52"],
+      "jawaban": 3,
+      "tingkat": "mudah",
+      "pembahasan": "Pola kuadrat: 2², 3², 4², 5², 6², 7² = 49. Jawaban: D."
+    },
+    {
+      "id": "ind-002",
+      "soal": "1, 3, 7, 13, 21, ...",
+      "opsi": ["A. 29", "B. 30", "C. 31", "D. 32", "E. 33"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Selisih: 2, 4, 6, 8, 10 (bertambah 2). 21 + 10 = 31. Jawaban: C."
+    },
+    {
+      "id": "ind-003",
+      "soal": "2, 3, 5, 8, 13, 21, ...",
+      "opsi": ["A. 29", "B. 32", "C. 34", "D. 36", "E. 38"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Pola Fibonacci: setiap suku = jumlah dua suku sebelumnya. 13+21=34. Jawaban: C."
+    },
+    {
+      "id": "ind-004",
+      "soal": "100, 90, 81, 73, 66, ...",
+      "opsi": ["A. 58", "B. 59", "C. 60", "D. 61", "E. 62"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Selisih: -10, -9, -8, -7, -6 (berkurang 1 tiap langkah). 66 - 6 = 60. Jawaban: C."
+    },
+    {
+      "id": "ind-005",
+      "soal": "2, 6, 18, 54, ...",
+      "opsi": ["A. 108", "B. 144", "C. 162", "D. 180", "E. 216"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Rasio ×3: 2×3=6, 6×3=18, 18×3=54, 54×3=162. Jawaban: C."
+    },
+    {
+      "id": "ind-006",
+      "soal": "1, 4, 2, 5, 3, 6, 4, ...",
+      "opsi": ["A. 5", "B. 6", "C. 7", "D. 8", "E. 9"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Deret selang-seling. Ganjil: 1,2,3,4 (+1). Genap: 4,5,6,7 (+1). Suku ke-8 (genap) = 7. Jawaban: C."
+    },
+    {
+      "id": "ind-007",
+      "soal": "5, 10, 20, 40, ...",
+      "opsi": ["A. 60", "B. 70", "C. 75", "D. 80", "E. 90"],
+      "jawaban": 3,
+      "tingkat": "mudah",
+      "pembahasan": "Rasio ×2: 5→10→20→40→80. Jawaban: D."
+    },
+    {
+      "id": "ind-008",
+      "soal": "1, 1, 2, 6, 24, ...",
+      "opsi": ["A. 48", "B. 100", "C. 120", "D. 144", "E. 240"],
+      "jawaban": 2,
+      "tingkat": "sulit",
+      "pembahasan": "Pola faktorial: 1!=1, 1!=1, 2!=2, 3!=6, 4!=24, 5!=120. Jawaban: C."
+    },
+    {
+      "id": "ind-009",
+      "soal": "7, 14, 21, 28, ...",
+      "opsi": ["A. 33", "B. 35", "C. 36", "D. 42", "E. 49"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Kelipatan 7: 7×1, 7×2, 7×3, 7×4, 7×5=35. Jawaban: B."
+    },
+    {
+      "id": "ind-010",
+      "soal": "3, 6, 11, 18, 27, ...",
+      "opsi": ["A. 36", "B. 38", "C. 38", "D. 38", "E. 38"],
+      "jawaban": 3,
+      "tingkat": "sedang",
+      "pembahasan": "Selisih: 3, 5, 7, 9, 11 (bertambah 2). 27 + 11 = 38. Jawaban: D."
+    },
+    {
+      "id": "ind-011",
+      "soal": "Setiap pagi Rudi berolahraga dan badannya selalu segar. Senin berolahraga → segar. Selasa berolahraga → segar. Rabu berolahraga → segar. Kesimpulan terbaik adalah...",
+      "opsi": ["A. Rudi selalu segar sepanjang hari", "B. Olahraga pagi membuat Rudi segar", "C. Rudi tidak pernah sakit", "D. Semua orang yang olahraga pasti segar", "E. Olahraga tidak ada manfaatnya"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Dari pengamatan berulang: olahraga pagi → Rudi segar. Generalisasi terbatas pada Rudi, tidak semua orang. Jawaban: B."
+    },
+    {
+      "id": "ind-012",
+      "soal": "Tanaman A diberi pupuk → tumbuh subur. Tanaman B diberi pupuk → tumbuh subur. Tanaman C diberi pupuk → tumbuh subur. Tanaman D tidak diberi pupuk → tidak subur. Kesimpulan terbaik...",
+      "opsi": ["A. Semua tanaman harus diberi pupuk", "B. Pupuk menyebabkan tanaman tumbuh subur", "C. Tanaman D cacat", "D. Hanya pupuk tertentu yang efektif", "E. Semua tanaman sama"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Pola konsisten: diberi pupuk → subur; tidak diberi pupuk → tidak subur. Induktif: pupuk berpengaruh pada pertumbuhan. Jawaban: B."
+    },
+    {
+      "id": "ind-013",
+      "soal": "36, 30, 25, 21, 18, ...",
+      "opsi": ["A. 14", "B. 15", "C. 16", "D. 17", "E. 18"],
+      "jawaban": 2,
+      "tingkat": "sulit",
+      "pembahasan": "Selisih: -6, -5, -4, -3, -2. 18 - 2 = 16. Jawaban: C."
+    },
+    {
+      "id": "ind-014",
+      "soal": "2, 4, 12, 48, ...",
+      "opsi": ["A. 96", "B. 120", "C. 192", "D. 240", "E. 240"],
+      "jawaban": 3,
+      "tingkat": "sedang",
+      "pembahasan": "Rasio: ×2, ×3, ×4, ×5. 48 × 5 = 240. Jawaban: D."
+    },
+    {
+      "id": "ind-015",
+      "soal": "10, 8, 11, 7, 12, 6, ...",
+      "opsi": ["A. 11", "B. 12", "C. 13", "D. 14", "E. 15"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Deret selang-seling. Ganjil: 10,11,12,13 (+1). Genap: 8,7,6,5 (-1). Suku ke-7 (ganjil) = 13. Jawaban: C."
+    }
+  ]
+}

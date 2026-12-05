@@ -1,0 +1,174 @@
+{
+  "id": "perbandingan",
+  "teori": [
+    {
+      "judul": "Perbandingan Senilai",
+      "isi": "Dua besaran berbanding senilai jika satu meningkat, yang lain ikut meningkat dengan proporsi sama.\na/b = c/d  →  a×d = b×c\n\nContoh: 3 buku = Rp 30.000, 7 buku = ?\n3/30.000 = 7/x → x = (7×30.000)/3 = 70.000"
+    },
+    {
+      "judul": "Perbandingan Berbalik Nilai",
+      "isi": "Dua besaran berbanding berbalik jika satu meningkat, yang lain justru menurun.\na × b = c × d\n\nContoh: 5 pekerja selesai dalam 12 hari. 3 pekerja selesai dalam berapa hari?\n5 × 12 = 3 × x → x = 60/3 = 20 hari"
+    },
+    {
+      "judul": "Perbandingan Campuran",
+      "isi": "Melibatkan lebih dari dua besaran.\n\nContoh: A:B = 2:3, B:C = 4:5. Cari A:B:C.\nSamakan nilai B: A:B = 8:12, B:C = 12:15.\nA:B:C = 8:12:15"
+    },
+    {
+      "judul": "Membagi dalam Perbandingan",
+      "isi": "Total dibagi sesuai rasio.\n\nContoh: Rp 500.000 dibagi A:B = 2:3.\nBagian A = 2/(2+3) × 500.000 = 200.000\nBagian B = 3/(2+3) × 500.000 = 300.000"
+    }
+  ],
+  "tips": [
+    "Tentukan dulu: senilai atau berbalik nilai? (lebih banyak → lebih cepat = berbalik nilai)",
+    "Untuk perbandingan bertingkat: samakan nilai tengah (B) agar bisa digabung",
+    "Cek jawaban: apakah logis dengan konteks soal?",
+    "Perbandingan 'selisih': jika A:B=3:5, selisih=2 bagian. Jika selisih=20, 1 bagian=10"
+  ],
+  "jebakanUmum": [
+    "Salah mengidentifikasi jenis perbandingan (senilai vs berbalik)",
+    "Lupa menjumlahkan bagian sebelum membagi",
+    "Tidak menyamakan nilai tengah saat menggabungkan perbandingan"
+  ],
+  "contohSoal": [
+    {
+      "soal": "Perbandingan uang Andi dan Budi = 3:5. Jika total uang mereka Rp 400.000, berapa uang Budi?",
+      "opsi": ["A. Rp 150.000", "B. Rp 200.000", "C. Rp 250.000", "D. Rp 300.000", "E. Rp 350.000"],
+      "jawaban": 2,
+      "pembahasan": "Total bagian = 3+5 = 8. Budi = 5/8 × 400.000 = 250.000. Jawaban: C."
+    },
+    {
+      "soal": "A:B = 2:3 dan B:C = 4:5. Perbandingan A:B:C adalah...",
+      "opsi": ["A. 2:3:4", "B. 8:12:15", "C. 4:6:5", "D. 2:4:5", "E. 6:9:10"],
+      "jawaban": 1,
+      "pembahasan": "Samakan B: A:B = 2:3 = 8:12. B:C = 4:5 = 12:15. A:B:C = 8:12:15. Jawaban: B."
+    },
+    {
+      "soal": "6 mesin membuat 300 produk dalam 10 hari. Berapa hari 9 mesin membuat 450 produk?",
+      "opsi": ["A. 8 hari", "B. 9 hari", "C. 10 hari", "D. 11 hari", "E. 12 hari"],
+      "jawaban": 2,
+      "pembahasan": "Mesin ↑ → hari ↓ (berbalik). Produk ↑ → hari ↑ (senilai).\nx = 10 × (6/9) × (450/300) = 10 × 2/3 × 3/2 = 10 hari. Jawaban: C."
+    }
+  ],
+  "bankSoal": [
+    {
+      "id": "per-001",
+      "soal": "Perbandingan umur ayah dan anak = 5:2. Jika umur ayah 45 tahun, umur anak adalah...",
+      "opsi": ["A. 14 tahun", "B. 16 tahun", "C. 18 tahun", "D. 20 tahun", "E. 22 tahun"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "5 bagian = 45 tahun, 1 bagian = 9 tahun. Anak = 2 × 9 = 18 tahun. Jawaban: C."
+    },
+    {
+      "id": "per-002",
+      "soal": "Rp 630.000 dibagi A, B, C dengan perbandingan 2:3:4. Bagian C adalah...",
+      "opsi": ["A. Rp 140.000", "B. Rp 180.000", "C. Rp 210.000", "D. Rp 240.000", "E. Rp 280.000"],
+      "jawaban": 3,
+      "tingkat": "mudah",
+      "pembahasan": "Total bagian = 2+3+4 = 9. C = 4/9 × 630.000 = 280.000. Jawaban: E."
+    },
+    {
+      "id": "per-003",
+      "soal": "4 orang menyelesaikan pekerjaan dalam 15 hari. Jika ditambah 2 orang lagi, selesai dalam berapa hari?",
+      "opsi": ["A. 8 hari", "B. 9 hari", "C. 10 hari", "D. 11 hari", "E. 12 hari"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Berbalik nilai: 4×15 = 6×x. x = 60/6 = 10 hari. Jawaban: C."
+    },
+    {
+      "id": "per-004",
+      "soal": "Skala peta 1:500.000. Jarak di peta 4 cm. Jarak sebenarnya adalah...",
+      "opsi": ["A. 2 km", "B. 20 km", "C. 200 km", "D. 2.000 km", "E. 20.000 km"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Jarak sebenarnya = 4 × 500.000 = 2.000.000 cm = 20 km. Jawaban: B."
+    },
+    {
+      "id": "per-005",
+      "soal": "A:B = 3:4, B:C = 5:6. A:B:C = ...",
+      "opsi": ["A. 15:20:24", "B. 3:4:6", "C. 3:5:6", "D. 9:12:15", "E. 15:20:30"],
+      "jawaban": 0,
+      "tingkat": "sedang",
+      "pembahasan": "A:B = 3:4 = 15:20. B:C = 5:6 = 20:24. A:B:C = 15:20:24. Jawaban: A."
+    },
+    {
+      "id": "per-006",
+      "soal": "Selisih uang kakak dan adik = Rp 50.000. Perbandingan kakak:adik = 3:2. Uang kakak adalah...",
+      "opsi": ["A. Rp 100.000", "B. Rp 125.000", "C. Rp 150.000", "D. Rp 175.000", "E. Rp 200.000"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Selisih = 3-2 = 1 bagian = 50.000. Kakak = 3 bagian = 150.000. Jawaban: C."
+    },
+    {
+      "id": "per-007",
+      "soal": "8 keran mengisi bak dalam 6 jam. Berapa keran yang dibutuhkan untuk mengisi dalam 4 jam?",
+      "opsi": ["A. 10", "B. 11", "C. 12", "D. 13", "E. 14"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Berbalik nilai: 8×6 = x×4. x = 48/4 = 12. Jawaban: C."
+    },
+    {
+      "id": "per-008",
+      "soal": "Bensin 5 liter dipakai untuk 60 km. Berapa liter bensin untuk 180 km?",
+      "opsi": ["A. 12 liter", "B. 13 liter", "C. 14 liter", "D. 15 liter", "E. 16 liter"],
+      "jawaban": 3,
+      "tingkat": "mudah",
+      "pembahasan": "Senilai: 5/60 = x/180. x = (5×180)/60 = 15. Jawaban: D."
+    },
+    {
+      "id": "per-009",
+      "soal": "Rp 240.000 untuk A:B:C = 1:2:3. Selisih bagian C dan A adalah...",
+      "opsi": ["A. Rp 60.000", "B. Rp 70.000", "C. Rp 75.000", "D. Rp 80.000", "E. Rp 90.000"],
+      "jawaban": 3,
+      "tingkat": "sedang",
+      "pembahasan": "Total = 6 bagian. 1 bagian = 40.000. A=40.000, C=120.000. Selisih = 80.000. Jawaban: D."
+    },
+    {
+      "id": "per-010",
+      "soal": "Umur ibu sekarang 3× umur anaknya. Jumlah umur mereka 48. Umur anak 5 tahun lagi adalah...",
+      "opsi": ["A. 15 tahun", "B. 16 tahun", "C. 17 tahun", "D. 18 tahun", "E. 19 tahun"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Anak=x, ibu=3x. x+3x=48 → 4x=48 → x=12. 5 tahun lagi = 12+5=17. Jawaban: C."
+    },
+    {
+      "id": "per-011",
+      "soal": "10 orang menyelesaikan 200 unit produk dalam 8 hari. Berapa hari 5 orang menyelesaikan 100 unit produk?",
+      "opsi": ["A. 6 hari", "B. 7 hari", "C. 8 hari", "D. 9 hari", "E. 10 hari"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "x = 8 × (10/5) × (100/200) = 8 × 2 × 0.5 = 8 hari. Jawaban: C."
+    },
+    {
+      "id": "per-012",
+      "soal": "P:Q = 5:3. Jika P dikurangi 10 dan Q ditambah 10, perbandingan menjadi 1:1. Nilai P awal adalah...",
+      "opsi": ["A. 25", "B. 30", "C. 35", "D. 40", "E. 50"],
+      "jawaban": 0,
+      "tingkat": "sulit",
+      "pembahasan": "P=5k, Q=3k. (5k-10)=(3k+10) → 2k=20 → k=10. P=50. Jawaban: E."
+    },
+    {
+      "id": "per-013",
+      "soal": "Modal A:B:C = 2:3:5. Keuntungan total Rp 1.500.000. Keuntungan B adalah...",
+      "opsi": ["A. Rp 300.000", "B. Rp 400.000", "C. Rp 450.000", "D. Rp 500.000", "E. Rp 550.000"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Total bagian=10. B=3/10×1.500.000=450.000. Jawaban: C."
+    },
+    {
+      "id": "per-014",
+      "soal": "Harga 3 kg apel = Rp 45.000. Harga 7 kg apel adalah...",
+      "opsi": ["A. Rp 95.000", "B. Rp 100.000", "C. Rp 105.000", "D. Rp 110.000", "E. Rp 115.000"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Senilai: 3/45.000 = 7/x. x = 7×45.000/3 = 105.000. Jawaban: C."
+    },
+    {
+      "id": "per-015",
+      "soal": "Kecepatan A:B = 4:5. Jika A butuh 25 menit untuk jarak tertentu, B butuh...",
+      "opsi": ["A. 18 menit", "B. 19 menit", "C. 20 menit", "D. 21 menit", "E. 22 menit"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Kecepatan lebih tinggi → waktu lebih singkat (berbalik). Waktu B = 25 × (4/5) = 20 menit. Jawaban: C."
+    }
+  ]
+}

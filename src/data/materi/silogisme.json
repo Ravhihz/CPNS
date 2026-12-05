@@ -1,0 +1,172 @@
+{
+  "id": "silogisme",
+  "teori": [
+    {
+      "judul": "Apa itu Silogisme?",
+      "isi": "Silogisme adalah penalaran deduktif yang terdiri dari dua premis (pernyataan) dan satu kesimpulan. Jika premis-premisnya benar, kesimpulannya PASTI benar."
+    },
+    {
+      "judul": "Struktur Silogisme",
+      "isi": "Premis Mayor (umum): Semua A adalah B\nPremis Minor (khusus): C adalah A\nKesimpulan: C adalah B\n\nContoh:\nPremis 1: Semua mahasiswa suka belajar\nPremis 2: Budi adalah mahasiswa\nKesimpulan: Budi suka belajar"
+    },
+    {
+      "judul": "Kata Kunci Silogisme",
+      "isi": "• 'Semua/Setiap' → hubungan universal\n• 'Sebagian/Beberapa' → hubungan parsial\n• 'Tidak ada/Bukan' → negasi\n• 'Jika...maka' → kondisional\nKesimpulan yang MUNGKIN BENAR saja TIDAK cukup — harus PASTI BENAR dari premis."
+    }
+  ],
+  "tips": [
+    "Gambar diagram Venn untuk visualisasi hubungan antar himpunan",
+    "Jika premis menggunakan 'sebagian', kesimpulan TIDAK BISA 'semua'",
+    "Dua premis negatif tidak bisa menghasilkan kesimpulan apapun",
+    "Jika salah satu premis negatif, kesimpulan harus negatif",
+    "Waspadai opsi 'Tidak dapat ditarik kesimpulan' — ini sering jawaban benar",
+    "Urutan: selalu temukan term tengah (middle term) yang muncul di kedua premis"
+  ],
+  "jebakanUmum": [
+    "Menyimpulkan lebih dari yang didukung premis ('sebagian' → 'semua')",
+    "Mengabaikan kemungkinan kesimpulan berlawanan",
+    "Tertukar antara 'mungkin benar' dan 'pasti benar'"
+  ],
+  "contohSoal": [
+    {
+      "soal": "Premis 1: Semua PNS wajib disiplin.\nPremis 2: Andi adalah PNS.\nKesimpulan yang tepat adalah...",
+      "opsi": ["A. Andi mungkin disiplin", "B. Andi wajib disiplin", "C. Semua orang disiplin", "D. PNS tidak perlu disiplin", "E. Tidak dapat disimpulkan"],
+      "jawaban": 1,
+      "pembahasan": "Andi termasuk himpunan PNS, dan semua PNS wajib disiplin. Maka Andi pasti wajib disiplin. Jawaban: B."
+    },
+    {
+      "soal": "Premis 1: Beberapa dokter adalah peneliti.\nPremis 2: Semua peneliti suka membaca.\nKesimpulan yang tepat...",
+      "opsi": ["A. Semua dokter suka membaca", "B. Tidak ada dokter yang suka membaca", "C. Beberapa dokter suka membaca", "D. Semua peneliti adalah dokter", "E. Peneliti tidak suka membaca"],
+      "jawaban": 2,
+      "pembahasan": "Beberapa dokter = peneliti, dan semua peneliti suka membaca. Maka beberapa dokter (yang juga peneliti) pasti suka membaca. Jawaban: C."
+    },
+    {
+      "soal": "Premis 1: Jika hujan, maka jalanan basah.\nPremis 2: Jalanan tidak basah.\nKesimpulan: ...",
+      "opsi": ["A. Hujan lebat", "B. Tidak hujan", "C. Mungkin hujan", "D. Jalanan licin", "E. Tidak dapat disimpulkan"],
+      "jawaban": 1,
+      "pembahasan": "Ini adalah modus tollens: Jika P maka Q; tidak Q; maka tidak P. Jalanan tidak basah → tidak hujan. Jawaban: B."
+    }
+  ],
+  "bankSoal": [
+    {
+      "id": "silogisme-001",
+      "soal": "Premis 1: Semua guru adalah pendidik.\nPremis 2: Bu Ani adalah guru.\nKesimpulan yang benar adalah...",
+      "opsi": ["A. Bu Ani bukan pendidik", "B. Semua pendidik adalah guru", "C. Bu Ani adalah pendidik", "D. Beberapa guru bukan pendidik", "E. Tidak dapat disimpulkan"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Bu Ani ∈ guru, semua guru ∈ pendidik → Bu Ani ∈ pendidik. Jawaban: C."
+    },
+    {
+      "id": "silogisme-002",
+      "soal": "Premis 1: Tidak ada koruptor yang jujur.\nPremis 2: Pak Budi jujur.\nKesimpulan yang benar...",
+      "opsi": ["A. Pak Budi adalah koruptor", "B. Pak Budi bukan koruptor", "C. Semua orang jujur bukan koruptor", "D. Koruptor bisa saja jujur", "E. Tidak dapat disimpulkan"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Tidak ada koruptor yang jujur = semua koruptor tidak jujur. Pak Budi jujur → Pak Budi bukan koruptor. Jawaban: B."
+    },
+    {
+      "id": "silogisme-003",
+      "soal": "Premis 1: Beberapa pegawai negeri memiliki motor.\nPremis 2: Semua yang memiliki motor membayar pajak.\nKesimpulan: ...",
+      "opsi": ["A. Semua pegawai negeri membayar pajak", "B. Beberapa pegawai negeri membayar pajak", "C. Tidak ada pegawai negeri yang membayar pajak", "D. Hanya pegawai negeri yang membayar pajak", "E. Tidak dapat disimpulkan"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Beberapa pegawai punya motor, semua punya motor bayar pajak → beberapa pegawai membayar pajak. Jawaban: B."
+    },
+    {
+      "id": "silogisme-004",
+      "soal": "Premis 1: Jika nilai ujian ≥ 70, maka lulus.\nPremis 2: Sita mendapat nilai 85.\nKesimpulan: ...",
+      "opsi": ["A. Sita tidak lulus", "B. Sita mungkin lulus", "C. Sita pasti lulus", "D. Semua siswa lulus", "E. Nilai Sita tidak cukup"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "85 ≥ 70, sehingga memenuhi syarat lulus. Maka Sita pasti lulus. Jawaban: C."
+    },
+    {
+      "id": "silogisme-005",
+      "soal": "Premis 1: Semua smartphone mahal.\nPremis 2: Sebagian barang mahal adalah mewah.\nKesimpulan: ...",
+      "opsi": ["A. Semua smartphone mewah", "B. Sebagian smartphone mewah", "C. Tidak ada smartphone yang mewah", "D. Semua barang mewah adalah smartphone", "E. Tidak dapat disimpulkan"],
+      "jawaban": 4,
+      "tingkat": "sulit",
+      "pembahasan": "Semua smartphone ⊂ mahal. Sebagian mahal ⊂ mewah. Kita tidak tahu apakah smartphone termasuk bagian mahal yang mewah atau tidak. Tidak dapat disimpulkan. Jawaban: E."
+    },
+    {
+      "id": "silogisme-006",
+      "soal": "Premis 1: Jika tidak rajin belajar, maka tidak lulus CPNS.\nPremis 2: Doni lulus CPNS.\nKesimpulan: ...",
+      "opsi": ["A. Doni tidak rajin belajar", "B. Doni rajin belajar", "C. Semua yang lulus CPNS rajin belajar", "D. Tidak rajin belajar pasti lulus", "E. Tidak dapat disimpulkan"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Jika tidak rajin → tidak lulus. Kontraposisinya: jika lulus → rajin belajar. Doni lulus → Doni rajin belajar. Jawaban: B."
+    },
+    {
+      "id": "silogisme-007",
+      "soal": "Premis 1: Semua atlet rajin berlatih.\nPremis 2: Semua yang rajin berlatih memiliki fisik prima.\nKesimpulan: ...",
+      "opsi": ["A. Sebagian atlet memiliki fisik prima", "B. Tidak ada atlet yang memiliki fisik prima", "C. Semua atlet memiliki fisik prima", "D. Semua yang fisik prima adalah atlet", "E. Tidak dapat disimpulkan"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Semua atlet → rajin berlatih → fisik prima. Transitif: semua atlet memiliki fisik prima. Jawaban: C."
+    },
+    {
+      "id": "silogisme-008",
+      "soal": "Premis 1: Beberapa hewan adalah karnivora.\nPremis 2: Beberapa karnivora adalah buas.\nKesimpulan: ...",
+      "opsi": ["A. Semua hewan buas", "B. Beberapa hewan buas", "C. Tidak ada hewan yang buas", "D. Semua karnivora buas", "E. Tidak dapat disimpulkan"],
+      "jawaban": 4,
+      "tingkat": "sulit",
+      "pembahasan": "Dua premis dengan 'beberapa' tidak menghasilkan kesimpulan pasti tentang hubungan hewan dan buas. Tidak dapat disimpulkan. Jawaban: E."
+    },
+    {
+      "id": "silogisme-009",
+      "soal": "Premis 1: Semua mahasiswa membayar UKT.\nPremis 2: Rudi tidak membayar UKT.\nKesimpulan: ...",
+      "opsi": ["A. Rudi adalah mahasiswa", "B. Rudi bukan mahasiswa", "C. Rudi sedang cuti", "D. UKT Rudi gratis", "E. Tidak dapat disimpulkan"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Modus tollens: semua mahasiswa bayar UKT; Rudi tidak bayar UKT; maka Rudi bukan mahasiswa. Jawaban: B."
+    },
+    {
+      "id": "silogisme-010",
+      "soal": "Premis 1: Tidak ada polisi yang melanggar hukum.\nPremis 2: Sebagian pelanggar hukum adalah pemuda.\nKesimpulan: ...",
+      "opsi": ["A. Sebagian pemuda adalah polisi", "B. Tidak ada polisi yang pemuda", "C. Sebagian pemuda bukan polisi", "D. Semua pemuda melanggar hukum", "E. Tidak dapat disimpulkan"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Polisi ∩ pelanggar hukum = kosong. Sebagian pemuda ⊂ pelanggar hukum. Pemuda yang melanggar hukum pasti bukan polisi → sebagian pemuda bukan polisi. Jawaban: C."
+    },
+    {
+      "id": "silogisme-011",
+      "soal": "Premis 1: Jika hujan deras, banjir terjadi.\nPremis 2: Banjir terjadi.\nKesimpulan: ...",
+      "opsi": ["A. Pasti hujan deras", "B. Tidak hujan deras", "C. Mungkin hujan deras, mungkin sebab lain", "D. Banjir bukan karena hujan", "E. Tidak dapat disimpulkan"],
+      "jawaban": 4,
+      "tingkat": "sulit",
+      "pembahasan": "Ini fallacy affirming the consequent. Banjir bisa terjadi karena sebab lain. Tidak dapat disimpulkan hujan deras terjadi. Jawaban: E."
+    },
+    {
+      "id": "silogisme-012",
+      "soal": "Premis 1: Semua kucing adalah mamalia.\nPremis 2: Semua mamalia bernapas dengan paru-paru.\nKesimpulan: ...",
+      "opsi": ["A. Sebagian kucing bernapas dengan paru-paru", "B. Semua kucing bernapas dengan paru-paru", "C. Hanya kucing yang bernapas dengan paru-paru", "D. Mamalia tidak bernapas", "E. Tidak dapat disimpulkan"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Semua kucing → mamalia → bernapas dengan paru-paru. Transitif sempurna. Jawaban: B."
+    },
+    {
+      "id": "silogisme-013",
+      "soal": "Premis 1: Beberapa pegawai teladan mendapat bonus.\nPremis 2: Pak Hasan mendapat bonus.\nKesimpulan: ...",
+      "opsi": ["A. Pak Hasan pasti pegawai teladan", "B. Pak Hasan bukan pegawai teladan", "C. Pak Hasan mungkin pegawai teladan", "D. Semua pegawai mendapat bonus", "E. Tidak dapat disimpulkan"],
+      "jawaban": 4,
+      "tingkat": "sedang",
+      "pembahasan": "Hanya beberapa teladan yang dapat bonus, bukan semua. Mendapat bonus tidak berarti pasti teladan. Tidak dapat disimpulkan. Jawaban: E."
+    },
+    {
+      "id": "silogisme-014",
+      "soal": "Premis 1: Semua peserta yang hadir wajib mengisi daftar hadir.\nPremis 2: Santi tidak mengisi daftar hadir.\nKesimpulan: ...",
+      "opsi": ["A. Santi hadir tapi lupa", "B. Santi tidak hadir", "C. Daftar hadir tidak penting", "D. Semua peserta tidak hadir", "E. Tidak dapat disimpulkan"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Modus tollens: hadir → isi daftar. Tidak isi daftar → tidak hadir. Jawaban: B."
+    },
+    {
+      "id": "silogisme-015",
+      "soal": "Premis 1: Semua karyawan baru mengikuti pelatihan.\nPremis 2: Semua peserta pelatihan mendapat sertifikat.\nPremis 3: Dian adalah karyawan baru.\nKesimpulan: ...",
+      "opsi": ["A. Dian tidak mendapat sertifikat", "B. Dian mendapat sertifikat", "C. Semua karyawan mendapat sertifikat", "D. Dian tidak mengikuti pelatihan", "E. Tidak dapat disimpulkan"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Dian karyawan baru → ikut pelatihan → dapat sertifikat. Rantai silogisme. Jawaban: B."
+    }
+  ]
+}

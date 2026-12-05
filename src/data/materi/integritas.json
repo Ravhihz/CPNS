@@ -1,0 +1,171 @@
+{
+  "id": "integritas",
+  "teori": [
+    {
+      "judul": "Pengertian Integritas",
+      "isi": "Integritas adalah kesesuaian antara pikiran, perkataan, dan tindakan. Seseorang berintegritas ketika ia konsisten menjalankan nilai-nilai moral yang baik, bahkan ketika tidak ada yang mengawasi."
+    },
+    {
+      "judul": "Dimensi Integritas ASN",
+      "isi": "1. Kejujuran: menyampaikan informasi sesuai fakta\n2. Tanggung jawab: menyelesaikan tugas dengan sepenuh hati\n3. Konsistensi: sikap tidak berubah karena tekanan/iming-iming\n4. Keberanian moral: berani menyatakan yang benar meski tidak populer\n5. Anti-korupsi: menolak segala bentuk gratifikasi/suap"
+    },
+    {
+      "judul": "Gratifikasi",
+      "isi": "Gratifikasi adalah pemberian dalam arti luas (uang, barang, diskon, fasilitas) kepada ASN yang diduga berkaitan dengan jabatan.\n\nASN WAJIB melaporkan gratifikasi ke KPK dalam 30 hari kerja.\n\nGratifikasi yang TIDAK wajib dilaporkan:\n• Dari keluarga yang jelas tidak ada konflik kepentingan\n• Pemberian dalam acara adat/pernikahan sesuai nilai yang wajar"
+    }
+  ],
+  "tips": [
+    "Soal TKP tidak ada jawaban salah dari sisi skoring, tapi ada pilihan yang bobotnya lebih tinggi",
+    "Pilih jawaban yang paling aktif dan bertanggung jawab, bukan yang pasif/menghindar",
+    "Integritas = lakukan yang benar meski sulit, bukan yang mudah",
+    "Gratifikasi apapun yang berkaitan dengan jabatan → lapor ke KPK dalam 30 hari",
+    "Jika ragu antara 2 jawaban: pilih yang lebih mengutamakan kepentingan publik/negara"
+  ],
+  "jebakanUmum": [
+    "Memilih jawaban yang 'baik untuk diri sendiri' bukan 'benar secara etika'",
+    "Mengira diam/tidak merespons adalah pilihan netral yang aman (biasanya pilihan ini berbobot rendah)",
+    "Mengira melaporkan rekan ke atasan adalah tidak loyal — padahal itu integritas"
+  ],
+  "contohSoal": [
+    {
+      "soal": "Atasan meminta Anda memalsukan laporan keuangan dengan iming-iming promosi jabatan. Respons Anda yang paling mencerminkan integritas adalah...",
+      "opsi": ["A. Memalsukan karena takut dipecat", "B. Menurut saja demi promosi", "C. Menolak dan menjelaskan risiko hukumnya kepada atasan", "D. Pura-pura sakit agar tidak mengerjakan", "E. Melapor langsung ke media"],
+      "jawaban": 2,
+      "pembahasan": "Menolak dengan alasan yang jelas dan profesional adalah bentuk integritas dan keberanian moral. Melapor ke media sebaiknya setelah jalur internal gagal. Jawaban: C."
+    },
+    {
+      "soal": "Seorang rekanan memberikan parcel senilai Rp 1 juta pada hari raya. Sebagai ASN terkait proyek tersebut, Anda sebaiknya...",
+      "opsi": ["A. Menerima karena nilainya kecil", "B. Menerima dan berterima kasih", "C. Menolak dan menjelaskan bahwa itu berkaitan dengan jabatan", "D. Menerima lalu melapor ke KPK dalam 30 hari", "E. Menerima dan membagikan ke teman kantor"],
+      "jawaban": 3,
+      "pembahasan": "Jika berkaitan dengan jabatan, parcel dari rekanan adalah gratifikasi. Boleh diterima lalu dilaporkan ke KPK dalam 30 hari kerja. Jika memilih menolak, itu juga benar — lebih aman. Jawaban: D (menerima + melapor ke KPK)."
+    },
+    {
+      "soal": "Anda menemukan kesalahan dalam laporan yang sudah ditandatangani atasan. Sikap yang paling berintegritas adalah...",
+      "opsi": ["A. Diam saja agar tidak mempermalukan atasan", "B. Memberi tahu atasan secara pribadi agar bisa diperbaiki", "C. Langsung memperbaiki tanpa sepengetahuan siapapun", "D. Menyebarkan kesalahan itu ke rekan", "E. Mengabaikan karena itu bukan tanggung jawab Anda"],
+      "jawaban": 1,
+      "pembahasan": "Memberitahu atasan secara langsung dan privat adalah bentuk integritas — jujur tapi tetap menghormati hierarki. Jawaban: B."
+    }
+  ],
+  "bankSoal": [
+    {
+      "id": "int-001",
+      "soal": "Rekan kerja meminta Anda menandatangani daftar hadir meskipun ia tidak masuk. Respons Anda...",
+      "opsi": ["A. Menandatangani karena kasihan", "B. Menolak dan menjelaskan bahwa ini melanggar aturan", "C. Menandatangani tapi bilang jangan diulangi", "D. Pura-pura tidak mendengar", "E. Bertanya dulu ke atasan"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Menolak dengan alasan yang jelas adalah bentuk integritas — tidak terlibat dalam pemalsuan dokumen. Jawaban: B."
+    },
+    {
+      "id": "int-002",
+      "soal": "Anda menemukan uang tunai Rp 500.000 di laci meja kantor yang bukan milik Anda. Tindakan terbaik adalah...",
+      "opsi": ["A. Menyimpannya karena tidak tahu pemiliknya", "B. Mengumumkan penemuan di kantor dan menyerahkan ke petugas", "C. Membelanjakan karena tidak ada yang tahu", "D. Melapor ke polisi langsung", "E. Menyerahkan ke orang terdekat"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Mengumumkan dan menyerahkan ke petugas adalah langkah jujur dan bertanggung jawab. Jawaban: B."
+    },
+    {
+      "id": "int-003",
+      "soal": "Kewajiban ASN untuk melaporkan gratifikasi kepada KPK adalah dalam waktu...",
+      "opsi": ["A. 7 hari kerja", "B. 14 hari kerja", "C. 30 hari kerja", "D. 60 hari kerja", "E. 90 hari kerja"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Berdasarkan UU KPK, gratifikasi wajib dilaporkan ke KPK dalam 30 hari kerja. Jawaban: C."
+    },
+    {
+      "id": "int-004",
+      "soal": "Sikap yang BUKAN merupakan cerminan integritas adalah...",
+      "opsi": ["A. Jujur meskipun merugikan diri sendiri", "B. Menyelesaikan pekerjaan dengan sungguh-sungguh", "C. Mengubah laporan agar terlihat baik di mata atasan", "D. Berani menyatakan ketidaksetujuan secara profesional", "E. Menolak suap meski dalam kesulitan keuangan"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Mengubah laporan agar terlihat baik (tidak sesuai fakta) adalah kebohongan — bertentangan dengan integritas. Jawaban: C."
+    },
+    {
+      "id": "int-005",
+      "soal": "Ketika Anda menyadari telah membuat kesalahan dalam pekerjaan, respons berintegritas adalah...",
+      "opsi": ["A. Menyembunyikan kesalahan", "B. Menyalahkan rekan kerja", "C. Mengakui kesalahan dan berupaya memperbaikinya", "D. Pura-pura tidak tahu", "E. Resign dari pekerjaan"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Mengakui kesalahan dan memperbaikinya adalah tanggung jawab — inti dari integritas. Jawaban: C."
+    },
+    {
+      "id": "int-006",
+      "soal": "Anda ditugaskan mengawasi proyek namun kontraktornya adalah saudara Anda. Tindakan berintegritas adalah...",
+      "opsi": ["A. Meloloskan proyek karena saudara sendiri lebih terpercaya", "B. Melaporkan konflik kepentingan ke atasan dan meminta digantikan", "C. Menilai sedikit lebih tinggi tanpa alasan jelas", "D. Diam saja dan bertindak normal", "E. Meminta saudara menyuap penilai lain"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Melaporkan konflik kepentingan adalah bentuk integritas tertinggi — menghindari posisi yang membias penilaian. Jawaban: B."
+    },
+    {
+      "id": "int-007",
+      "soal": "Prinsip 'konsistensi' dalam integritas berarti...",
+      "opsi": ["A. Selalu setuju dengan atasan", "B. Berperilaku sama baiknya saat diawasi maupun tidak", "C. Tidak pernah berubah pendapat", "D. Mengerjakan hal yang sama setiap hari", "E. Tidak mau menerima kritik"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Konsistensi = berperilaku sesuai nilai moral baik saat diawasi maupun tidak. Orang berintegritas tidak punya 'wajah dua'. Jawaban: B."
+    },
+    {
+      "id": "int-008",
+      "soal": "Rekan Anda sering memanfaatkan fasilitas kantor (printer, listrik) untuk kepentingan pribadi. Respons terbaik Anda...",
+      "opsi": ["A. Ikut memanfaatkan juga", "B. Melaporkan langsung ke BPK", "C. Mengingatkan secara baik bahwa itu tidak diperbolehkan", "D. Pura-pura tidak melihat", "E. Memotret dan menyebarkan ke media"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Mengingatkan secara baik adalah langkah pertama yang tepat — menjaga integritas lingkungan kerja tanpa membesar-besarkan masalah. Jawaban: C."
+    },
+    {
+      "id": "int-009",
+      "soal": "Whistleblowing (pelaporan pelanggaran oleh orang dalam) merupakan tindakan yang...",
+      "opsi": ["A. Tidak loyal kepada organisasi", "B. Berbahaya dan sebaiknya dihindari", "C. Mencerminkan integritas dan tanggung jawab terhadap kepentingan publik", "D. Hanya boleh dilakukan atasan", "E. Melanggar etika profesi"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Whistleblowing adalah bentuk keberanian moral — melaporkan pelanggaran demi kepentingan publik meski ada risiko pribadi. Jawaban: C."
+    },
+    {
+      "id": "int-010",
+      "soal": "Anda mendapat tawaran proyek dari pihak swasta yang menjanjikan komisi besar jika Anda membantu meloloskan proposal mereka. Sikap Anda...",
+      "opsi": ["A. Menerima karena gajinya kecil", "B. Mempertimbangkan dulu besar komisinya", "C. Menolak dan melaporkan sebagai bentuk gratifikasi/suap", "D. Menerima tapi tidak bicara ke siapapun", "E. Meminta rekan untuk menerimanya atas namanya"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Komisi dari pihak swasta berkaitan dengan jabatan adalah suap/gratifikasi. Menolak dan melaporkan adalah tindakan integritas. Jawaban: C."
+    },
+    {
+      "id": "int-011",
+      "soal": "Saat sesi evaluasi kinerja, Anda diminta melaporkan prestasi tim. Sikap berintegritas adalah...",
+      "opsi": ["A. Melebih-lebihkan prestasi agar tim mendapat penilaian baik", "B. Melaporkan prestasi dan hambatan secara akurat dan objektif", "C. Merendahkan pencapaian agar terlihat rendah hati", "D. Hanya melaporkan yang baik-baik saja", "E. Menunda pelaporan"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Pelaporan akurat dan objektif adalah bentuk kejujuran — inti integritas. Jawaban: B."
+    },
+    {
+      "id": "int-012",
+      "soal": "Seseorang yang memiliki integritas tinggi akan...",
+      "opsi": ["A. Berbeda sikapnya di depan atasan dan di belakang", "B. Berani menyatakan ketidaksetujuan secara profesional kepada siapapun", "C. Selalu menghindari konflik bagaimanapun caranya", "D. Mementingkan keselamatan diri sendiri", "E. Tidak pernah membuat kesalahan"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Keberanian moral — menyatakan yang benar meski tidak populer — adalah tanda integritas tinggi. Jawaban: B."
+    },
+    {
+      "id": "int-013",
+      "soal": "Anda menjabat sebagai penguji dalam seleksi CPNS dan menemukan salah satu peserta adalah kerabat dekat Anda. Tindakan Anda...",
+      "opsi": ["A. Memberi nilai lebih tinggi diam-diam", "B. Berpura-pura tidak mengenalnya", "C. Melaporkan dan mengundurkan diri sebagai penguji untuk peserta tersebut", "D. Meminta rekan menilainya tanpa sepengetahuan pimpinan", "E. Menilai saja secara normal"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Mengundurkan diri dari menilai kerabat menghindari konflik kepentingan — bentuk integritas tertinggi dalam proses seleksi. Jawaban: C."
+    },
+    {
+      "id": "int-014",
+      "soal": "Dampak jangka panjang dari budaya integritas di lingkungan kerja adalah...",
+      "opsi": ["A. Pegawai bekerja lebih lambat", "B. Meningkatnya kepercayaan publik dan efektivitas organisasi", "C. Berkurangnya inovasi", "D. Meningkatnya birokrasi", "E. Pegawai menjadi tidak berani berpendapat"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Integritas membangun kepercayaan publik dan meningkatkan efektivitas karena keputusan diambil berdasarkan fakta, bukan kepentingan sempit. Jawaban: B."
+    },
+    {
+      "id": "int-015",
+      "soal": "ASN yang menjalankan integritas dalam kondisi tekanan kuat menunjukkan kualitas...",
+      "opsi": ["A. Keras kepala", "B. Keberanian moral", "C. Tidak kooperatif", "D. Individualis", "E. Anti-sosial"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Mempertahankan nilai benar di bawah tekanan adalah keberanian moral — kualitas integritas yang paling berharga. Jawaban: B."
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "jkw",
+  "teori": [
+    {
+      "judul": "Jaringan Kerja dalam Konteks ASN",
+      "isi": "Jaringan kerja (networking) bagi ASN adalah kemampuan membangun, memelihara, dan memanfaatkan hubungan profesional untuk mendukung pelaksanaan tugas dan pengembangan organisasi. Berbeda dari nepotisme — jaringan kerja ASN berorientasi pada kepentingan publik, bukan kepentingan pribadi."
+    },
+    {
+      "judul": "Jenis Jaringan Kerja",
+      "isi": "1. Jaringan internal: antar unit/divisi dalam satu instansi\n2. Jaringan eksternal: dengan instansi pemerintah lain, LSM, swasta, akademisi\n3. Jaringan formal: protokol resmi, MoU, koordinasi struktural\n4. Jaringan informal: hubungan personal yang mendukung kerja"
+    },
+    {
+      "judul": "Manfaat Jaringan Kerja",
+      "isi": "• Mempercepat alur informasi\n• Meningkatkan kolaborasi lintas instansi\n• Membuka peluang inovasi dan solusi baru\n• Mendukung program pemerintah yang lintas sektoral\n• Meningkatkan kapasitas dan kompetensi ASN"
+    },
+    {
+      "judul": "Prinsip Jaringan Kerja ASN",
+      "isi": "• Berorientasi pada kepentingan publik\n• Transparan dan dapat dipertanggungjawabkan\n• Tidak digunakan untuk kepentingan pribadi/kelompok\n• Berbasis kompetensi, bukan kedekatan personal semata\n• Menjaga kerahasiaan informasi yang bersifat rahasia"
+    }
+  ],
+  "tips": [
+    "Soal JKW sering meminta respons dalam konteks koordinasi — pilih yang paling kolaboratif dan efisien",
+    "Jaringan kerja yang baik = mendukung tugas negara, bukan kepentingan pribadi",
+    "Jika ada konflik kepentingan dalam jaringan kerja → prioritaskan kepentingan publik",
+    "Membangun jaringan ≠ mencari koneksi untuk KKN"
+  ],
+  "jebakanUmum": [
+    "Mengira jaringan kerja = nepotisme (berbeda: nepotisme untuk kepentingan pribadi, jaringan kerja untuk kepentingan publik)",
+    "Memilih respons yang terlalu individualis (mengerjakan sendiri padahal butuh koordinasi)",
+    "Mengabaikan jalur formal/prosedural dalam koordinasi"
+  ],
+  "contohSoal": [
+    {
+      "soal": "Anda mendapat tugas yang memerlukan data dari instansi lain. Cara terbaik membangun jaringan kerja untuk menyelesaikan tugas ini adalah...",
+      "opsi": ["A. Langsung ambil data tanpa izin", "B. Minta bantuan teman pribadi di instansi tersebut tanpa prosedur", "C. Koordinasi resmi melalui surat dan jalur formal antar instansi", "D. Menunda pekerjaan sampai ada instruksi atasan", "E. Mengabaikan kebutuhan data tersebut"],
+      "jawaban": 2,
+      "pembahasan": "Koordinasi resmi melalui jalur formal adalah cara yang benar, transparan, dan dapat dipertanggungjawabkan. Jawaban: C."
+    },
+    {
+      "soal": "Rekan kerja dari divisi lain meminta bantuan Anda untuk proyek yang tidak ada hubungannya dengan tugas Anda. Respons terbaik adalah...",
+      "opsi": ["A. Menolak karena bukan tugas Anda", "B. Membantu jika memungkinkan dan tidak mengganggu tugas utama", "C. Menyuruh dia cari bantuan dari tempat lain", "D. Langsung menyetujui meski pekerjaan Anda menumpuk", "E. Meminta imbalan terlebih dahulu"],
+      "jawaban": 1,
+      "pembahasan": "Kolaborasi dan saling membantu dalam batas kemampuan tanpa mengabaikan tugas utama adalah cerminan jaringan kerja yang baik. Jawaban: B."
+    },
+    {
+      "soal": "Yang BUKAN merupakan prinsip jaringan kerja ASN yang baik adalah...",
+      "opsi": ["A. Transparansi", "B. Berorientasi kepentingan publik", "C. Memanfaatkan relasi untuk kepentingan pribadi", "D. Berbasis kompetensi", "E. Dapat dipertanggungjawabkan"],
+      "jawaban": 2,
+      "pembahasan": "Memanfaatkan relasi untuk kepentingan pribadi adalah bentuk penyalahgunaan jabatan, bukan jaringan kerja yang baik. Jawaban: C."
+    }
+  ],
+  "bankSoal": [
+    {
+      "id": "jkw-001",
+      "soal": "Manfaat utama jaringan kerja lintas instansi bagi ASN adalah...",
+      "opsi": ["A. Mendapatkan keuntungan finansial pribadi", "B. Mempercepat penyelesaian tugas yang bersifat lintas sektoral", "C. Menghindari pengawasan atasan", "D. Memudahkan promosi jabatan", "E. Mengurangi beban kerja individu"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Jaringan kerja lintas instansi utamanya untuk mempermudah koordinasi dan penyelesaian tugas yang melibatkan banyak pihak. Jawaban: B."
+    },
+    {
+      "id": "jkw-002",
+      "soal": "Saat menghadapi masalah teknis yang di luar keahlian Anda, respons yang mencerminkan jaringan kerja yang baik adalah...",
+      "opsi": ["A. Memutuskan sendiri meski tidak yakin", "B. Menghubungi ahlinya di instansi lain atau dalam tim", "C. Mengabaikan masalah tersebut", "D. Menyalahkan sistem", "E. Mundur dari penugasan"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Memanfaatkan jaringan untuk mendapatkan keahlian yang dibutuhkan adalah inti dari jaringan kerja yang efektif. Jawaban: B."
+    },
+    {
+      "id": "jkw-003",
+      "soal": "Perbedaan jaringan kerja dan nepotisme terletak pada...",
+      "opsi": ["A. Jumlah orang yang terlibat", "B. Orientasi dan tujuannya (publik vs pribadi)", "C. Tingkat formalitasnya", "D. Jabatan orang yang terlibat", "E. Tidak ada perbedaan"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Jaringan kerja berorientasi pada kepentingan publik/tugas negara. Nepotisme menggunakan relasi untuk kepentingan pribadi/kelompok. Jawaban: B."
+    },
+    {
+      "id": "jkw-004",
+      "soal": "Membangun jaringan kerja yang efektif dimulai dengan...",
+      "opsi": ["A. Mencari orang berpengaruh", "B. Membangun reputasi profesional yang baik dan terpercaya", "C. Sering hadir di pesta", "D. Memberikan hadiah kepada rekan", "E. Mencari jabatan tinggi"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Reputasi profesional yang baik adalah fondasi jaringan kerja yang kuat dan berkelanjutan. Jawaban: B."
+    },
+    {
+      "id": "jkw-005",
+      "soal": "Ketika terjadi miskomunikasi antar instansi dalam proyek bersama, langkah terbaik adalah...",
+      "opsi": ["A. Menyalahkan instansi lain", "B. Membiarkan saja hingga proyek gagal", "C. Mengadakan pertemuan klarifikasi dan menyamakan pemahaman", "D. Mundur dari proyek", "E. Melanjutkan dengan asumsi sendiri"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Pertemuan klarifikasi memperkuat koordinasi dan memastikan semua pihak satu arah — inti jaringan kerja yang efektif. Jawaban: C."
+    },
+    {
+      "id": "jkw-006",
+      "soal": "Seorang pejabat menggunakan koneksinya untuk meloloskan anggaran yang sebenarnya tidak sesuai ketentuan. Ini adalah contoh...",
+      "opsi": ["A. Jaringan kerja yang baik", "B. Kolaborasi lintas sektoral", "C. Penyalahgunaan jaringan untuk kepentingan pribadi (KKN)", "D. Efisiensi birokrasi", "E. Inovasi pelayanan"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Menggunakan koneksi untuk meloloskan anggaran yang tidak sesuai ketentuan adalah KKN — penyalahgunaan wewenang dan jaringan. Jawaban: C."
+    },
+    {
+      "id": "jkw-007",
+      "soal": "ASN yang baik dalam jaringan kerja akan...",
+      "opsi": ["A. Menyimpan informasi penting untuk dirinya sendiri", "B. Berbagi informasi yang relevan dengan rekan dan instansi terkait", "C. Hanya berinteraksi dengan atasan", "D. Menghindari kerja sama dengan instansi lain", "E. Hanya membantu jika ada imbalan"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Berbagi informasi yang relevan mendukung kolaborasi dan efektivitas kerja bersama. Jawaban: B."
+    },
+    {
+      "id": "jkw-008",
+      "soal": "Media sosial dapat dimanfaatkan ASN untuk jaringan kerja dengan cara...",
+      "opsi": ["A. Memposting semua rahasia kantor", "B. Mengkritik instansi lain secara publik", "C. Berbagi pengetahuan profesional dan terhubung dengan komunitas sejenis", "D. Mempromosikan kepentingan politik", "E. Menyebarkan gosip kantor"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Media sosial yang digunakan secara profesional dapat memperluas jaringan dan berbagi pengetahuan. Jawaban: C."
+    },
+    {
+      "id": "jkw-009",
+      "soal": "Kolaborasi antar instansi dalam program pemberdayaan masyarakat mencerminkan jaringan kerja yang...",
+      "opsi": ["A. Sentralistik", "B. Lintas sektoral dan berorientasi publik", "C. Eksklusif", "D. Berbasis kepentingan pribadi", "E. Tidak terstruktur"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Kolaborasi lintas instansi untuk pemberdayaan masyarakat adalah bentuk jaringan kerja yang ideal: lintas sektoral dan berorientasi publik. Jawaban: B."
+    },
+    {
+      "id": "jkw-010",
+      "soal": "Ketika diminta menjadi penghubung antara instansi Anda dan instansi mitra, sikap yang paling tepat adalah...",
+      "opsi": ["A. Memonopoli informasi agar posisi Anda kuat", "B. Memfasilitasi komunikasi kedua belah pihak secara transparan", "C. Hanya menyampaikan informasi yang menguntungkan instansi sendiri", "D. Menghindari tanggung jawab tersebut", "E. Menerima bayaran dari instansi mitra"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Penghubung yang baik memfasilitasi komunikasi secara transparan untuk kepentingan kedua pihak dan tujuan bersama. Jawaban: B."
+    },
+    {
+      "id": "jkw-011",
+      "soal": "Program 'one door service' di pemerintahan memanfaatkan jaringan kerja dengan cara...",
+      "opsi": ["A. Menggabungkan semua pelayanan ke satu orang", "B. Mengintegrasikan data dan layanan dari berbagai instansi dalam satu titik layanan", "C. Mengurangi jumlah pegawai", "D. Menutup kantor pelayanan yang ada", "E. Memusatkan semua keputusan ke pusat"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "One door service mengintegrasikan jaringan antar instansi sehingga masyarakat cukup datang ke satu tempat untuk berbagai layanan. Jawaban: B."
+    },
+    {
+      "id": "jkw-012",
+      "soal": "Hambatan utama jaringan kerja ASN yang efektif adalah...",
+      "opsi": ["A. Terlalu banyak kolaborasi", "B. Ego sektoral — masing-masing instansi tidak mau berbagi", "C. Terlalu banyak transparansi", "D. Kurangnya aturan", "E. Terlalu banyak pegawai"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Ego sektoral (silo mentality) adalah hambatan utama jaringan kerja — setiap instansi merasa wilayahnya sendiri dan enggan berkolaborasi. Jawaban: B."
+    },
+    {
+      "id": "jkw-013",
+      "soal": "Kepercayaan (trust) dalam jaringan kerja dibangun melalui...",
+      "opsi": ["A. Memberi hadiah rutin kepada rekan", "B. Konsistensi, kejujuran, dan menepati komitmen", "C. Menjanjikan hal-hal yang muluk", "D. Merahasiakan informasi penting", "E. Selalu setuju dengan semua pendapat rekan"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Kepercayaan dibangun dari konsistensi dan integritas — menepati janji dan berlaku jujur dalam hubungan profesional. Jawaban: B."
+    },
+    {
+      "id": "jkw-014",
+      "soal": "ASN yang keluar dari jabatan masih boleh memanfaatkan jaringan kerja lamanya selama...",
+      "opsi": ["A. Untuk kepentingan pribadi selama tidak ada yang tahu", "B. Untuk tujuan yang tidak bertentangan dengan kepentingan negara", "C. Tidak boleh sama sekali", "D. Untuk bisnis pribadi saja", "E. Kapan saja dan untuk apa saja"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Jaringan boleh dimanfaatkan pasca-jabatan, selama tidak digunakan untuk kepentingan yang merugikan negara atau melanggar etika. Jawaban: B."
+    },
+    {
+      "id": "jkw-015",
+      "soal": "Prinsip utama yang membedakan jaringan kerja ASN dari jaringan bisnis swasta adalah...",
+      "opsi": ["A. Ukuran jaringannya", "B. Orientasi layanan publik vs orientasi profit", "C. Teknologi yang digunakan", "D. Jumlah koneksinya", "E. Tingkat formalitas pertemuan"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Jaringan kerja ASN berorientasi pada layanan publik dan kepentingan negara, bukan pada profit atau kepentingan komersial. Jawaban: B."
+    }
+  ]
+}

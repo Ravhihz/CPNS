@@ -1,0 +1,167 @@
+{
+  "id": "analogi",
+  "teori": [
+    {
+      "judul": "Apa itu Analogi?",
+      "isi": "Analogi adalah soal yang menguji kemampuan mengenali hubungan logis antara dua kata, lalu menerapkan hubungan yang sama pada pasangan kata lain. Format soal: A : B = C : ?"
+    },
+    {
+      "judul": "Jenis Hubungan Analogi",
+      "isi": "1. Bagian–Keseluruhan: Roda : Mobil = Layar : Kapal\n2. Fungsi/Kegunaan: Pena : Menulis = Gunting : Memotong\n3. Sebab–Akibat: Hujan : Banjir = Api : Kebakaran\n4. Tingkatan/Derajat: Panas : Membara = Dingin : Membeku\n5. Sinonim/Antonim: Senang : Bahagia = Sedih : Susah\n6. Tempat/Profesi: Dokter : Rumah Sakit = Hakim : Pengadilan\n7. Bahan/Produk: Susu : Keju = Tebu : Gula\n8. Urutan Proses: Telur : Ayam = Kepompong : Kupu-kupu"
+    }
+  ],
+  "tips": [
+    "Buat kalimat hubungan dulu: 'A berfungsi untuk B' atau 'A adalah bagian dari B'",
+    "Gunakan kalimat yang SPESIFIK, bukan umum — semakin spesifik semakin mudah menemukan pasangan yang tepat",
+    "Hindari langsung tebak tanpa menentukan jenis hubungannya",
+    "Jika ada dua opsi yang mirip, buat kalimat lebih spesifik untuk menyaring",
+    "Perhatikan urutan: A:B harus sejajar arahnya dengan C:D"
+  ],
+  "jebakanUmum": [
+    "Terbalik arah hubungan: 'Kupu-kupu : Kepompong' bukan sama dengan 'Ayam : Telur'",
+    "Hubungan terlalu umum sehingga lebih dari satu jawaban terasa benar",
+    "Mengabaikan konteks waktu/proses (sebelum vs sesudah)"
+  ],
+  "contohSoal": [
+    {
+      "soal": "Lukisan : Kanvas = Patung : ...",
+      "opsi": ["A. Pahat", "B. Tanah liat", "C. Museum", "D. Seniman", "E. Galeri"],
+      "jawaban": 1,
+      "pembahasan": "Hubungan: Lukisan dibuat di atas Kanvas (media/bahan). Patung dibuat dari Tanah liat (media/bahan). Jawaban: B."
+    },
+    {
+      "soal": "Pilot : Pesawat = Masinis : ...",
+      "opsi": ["A. Rel", "B. Stasiun", "C. Kereta Api", "D. Tiket", "E. Penumpang"],
+      "jawaban": 2,
+      "pembahasan": "Hubungan: Pilot mengemudikan Pesawat (profesi–kendaraan). Masinis mengemudikan Kereta Api. Jawaban: C."
+    },
+    {
+      "soal": "Lapar : Makan = Haus : ...",
+      "opsi": ["A. Air", "B. Minum", "C. Dahaga", "D. Kenyang", "E. Makanan"],
+      "jawaban": 1,
+      "pembahasan": "Hubungan: Lapar diatasi dengan cara Makan (masalah–solusi). Haus diatasi dengan cara Minum. Jawaban: B."
+    }
+  ],
+  "bankSoal": [
+    {
+      "id": "analogi-001",
+      "soal": "Bunga : Tanaman = Rambut : ...",
+      "opsi": ["A. Sisir", "B. Gunting", "C. Manusia", "D. Tumbuh", "E. Hitam"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Bunga adalah bagian dari Tanaman. Rambut adalah bagian dari Manusia. Jawaban: C."
+    },
+    {
+      "id": "analogi-002",
+      "soal": "Koki : Dapur = Ilmuwan : ...",
+      "opsi": ["A. Buku", "B. Laboratorium", "C. Universitas", "D. Penelitian", "E. Mikroskop"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Koki bekerja di Dapur. Ilmuwan bekerja di Laboratorium. Jawaban: B."
+    },
+    {
+      "id": "analogi-003",
+      "soal": "Benih : Pohon = Embrio : ...",
+      "opsi": ["A. Sel", "B. Rahim", "C. Bayi", "D. Tumbuh", "E. Lahir"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Benih tumbuh menjadi Pohon (proses pertumbuhan). Embrio tumbuh menjadi Bayi. Jawaban: C."
+    },
+    {
+      "id": "analogi-004",
+      "soal": "Kata : Kalimat = Not : ...",
+      "opsi": ["A. Musik", "B. Melodi", "C. Piano", "D. Nada", "E. Lagu"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Kata-kata disusun menjadi Kalimat. Not-not disusun menjadi Melodi. Jawaban: B."
+    },
+    {
+      "id": "analogi-005",
+      "soal": "Penyair : Puisi = Komposer : ...",
+      "opsi": ["A. Orkestra", "B. Alat musik", "C. Simfoni", "D. Konser", "E. Penyanyi"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Penyair menciptakan Puisi. Komposer menciptakan Simfoni. Jawaban: C."
+    },
+    {
+      "id": "analogi-006",
+      "soal": "Rem : Kecepatan = Obat : ...",
+      "opsi": ["A. Dokter", "B. Apotek", "C. Kesembuhan", "D. Penyakit", "E. Dosis"],
+      "jawaban": 3,
+      "tingkat": "sedang",
+      "pembahasan": "Rem mengurangi Kecepatan. Obat mengurangi/menyembuhkan Penyakit. Jawaban: D."
+    },
+    {
+      "id": "analogi-007",
+      "soal": "Pohon : Hutan = Rumah : ...",
+      "opsi": ["A. Atap", "B. Kota", "C. Desa", "D. Kampung", "E. Pemukiman"],
+      "jawaban": 4,
+      "tingkat": "mudah",
+      "pembahasan": "Pohon berkumpul membentuk Hutan. Rumah berkumpul membentuk Pemukiman. Jawaban: E."
+    },
+    {
+      "id": "analogi-008",
+      "soal": "Telinga : Mendengar = Hidung : ...",
+      "opsi": ["A. Kepala", "B. Wajah", "C. Mencium", "D. Bernapas", "E. Mencium bau"],
+      "jawaban": 4,
+      "tingkat": "mudah",
+      "pembahasan": "Telinga berfungsi untuk Mendengar. Hidung berfungsi untuk Mencium bau. Jawaban: E."
+    },
+    {
+      "id": "analogi-009",
+      "soal": "Siang : Malam = Panas : ...",
+      "opsi": ["A. Api", "B. Matahari", "C. Terik", "D. Dingin", "E. Es"],
+      "jawaban": 3,
+      "tingkat": "mudah",
+      "pembahasan": "Siang dan Malam adalah antonim/lawan kata. Panas dan Dingin adalah antonim. Jawaban: D."
+    },
+    {
+      "id": "analogi-010",
+      "soal": "Peta : Wilayah = Diagram : ...",
+      "opsi": ["A. Gambar", "B. Data", "C. Grafik", "D. Angka", "E. Warna"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Peta adalah representasi visual dari Wilayah. Diagram adalah representasi visual dari Data. Jawaban: B."
+    },
+    {
+      "id": "analogi-011",
+      "soal": "Kapten : Kapal = Direktur : ...",
+      "opsi": ["A. Perusahaan", "B. Pegawai", "C. Kantor", "D. Rapat", "E. Keputusan"],
+      "jawaban": 0,
+      "tingkat": "mudah",
+      "pembahasan": "Kapten memimpin Kapal. Direktur memimpin Perusahaan. Jawaban: A."
+    },
+    {
+      "id": "analogi-012",
+      "soal": "Resep : Masakan = Cetak Biru : ...",
+      "opsi": ["A. Arsitek", "B. Bangunan", "C. Gambar", "D. Kontraktor", "E. Material"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Resep adalah panduan untuk membuat Masakan. Cetak Biru adalah panduan untuk membangun Bangunan. Jawaban: B."
+    },
+    {
+      "id": "analogi-013",
+      "soal": "Buku : Perpustakaan = Lukisan : ...",
+      "opsi": ["A. Kanvas", "B. Seniman", "C. Museum", "D. Galeri seni", "E. Cat"],
+      "jawaban": 3,
+      "tingkat": "mudah",
+      "pembahasan": "Buku disimpan/dipajang di Perpustakaan. Lukisan disimpan/dipajang di Galeri seni. Jawaban: D."
+    },
+    {
+      "id": "analogi-014",
+      "soal": "Gempa : Tsunami = Angin kencang : ...",
+      "opsi": ["A. Hujan", "B. Badai", "C. Topan", "D. Awan", "E. Petir"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Gempa dapat menyebabkan Tsunami. Angin kencang dapat menyebabkan Badai. Hubungan sebab-akibat. Jawaban: B."
+    },
+    {
+      "id": "analogi-015",
+      "soal": "Jam : Waktu = Termometer : ...",
+      "opsi": ["A. Panas", "B. Suhu", "C. Derajat", "D. Merkuri", "E. Kesehatan"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Jam digunakan untuk mengukur Waktu. Termometer digunakan untuk mengukur Suhu. Jawaban: B."
+    }
+  ]
+}

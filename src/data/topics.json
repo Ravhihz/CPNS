@@ -1,0 +1,182 @@
+[
+  {
+    "id": "analogi",
+    "nama": "Analogi",
+    "kategori": "TIU",
+    "deskripsi": "Mencari hubungan logis antara dua kata atau konsep",
+    "ikon": "🔗",
+    "warna": "tiu",
+    "tersedia": true
+  },
+  {
+    "id": "silogisme",
+    "nama": "Silogisme",
+    "kategori": "TIU",
+    "deskripsi": "Menarik kesimpulan dari dua pernyataan yang diberikan",
+    "ikon": "🔀",
+    "warna": "tiu",
+    "tersedia": true
+  },
+  {
+    "id": "penalaran-induktif",
+    "nama": "Penalaran Induktif",
+    "kategori": "TIU",
+    "deskripsi": "Menarik kesimpulan umum dari fakta-fakta khusus",
+    "ikon": "📈",
+    "warna": "tiu",
+    "tersedia": true
+  },
+  {
+    "id": "logika-analitik",
+    "nama": "Logika Analitik",
+    "kategori": "TIU",
+    "deskripsi": "Menganalisis pernyataan logis dan menentukan kesimpulan yang valid",
+    "ikon": "🧩",
+    "warna": "tiu",
+    "tersedia": true
+  },
+  {
+    "id": "berhitung",
+    "nama": "Berhitung",
+    "kategori": "TIU",
+    "deskripsi": "Operasi aritmetika, deret angka, dan perhitungan cepat",
+    "ikon": "🔢",
+    "warna": "tiu",
+    "tersedia": true
+  },
+  {
+    "id": "perbandingan",
+    "nama": "Perbandingan",
+    "kategori": "TIU",
+    "deskripsi": "Perbandingan senilai, berbalik nilai, dan campuran",
+    "ikon": "⚖️",
+    "warna": "tiu",
+    "tersedia": true
+  },
+  {
+    "id": "nasionalisme",
+    "nama": "Nasionalisme",
+    "kategori": "TWK",
+    "deskripsi": "Pemahaman tentang rasa cinta tanah air dan wawasan kebangsaan",
+    "ikon": "🇮🇩",
+    "warna": "twk",
+    "tersedia": true
+  },
+  {
+    "id": "pilar-negara",
+    "nama": "Pilar Negara",
+    "kategori": "TWK",
+    "deskripsi": "Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "ikon": "🏛️",
+    "warna": "twk",
+    "tersedia": true
+  },
+  {
+    "id": "anti-radikal",
+    "nama": "Anti Radikalisme",
+    "kategori": "TWK",
+    "deskripsi": "Memahami dan mencegah paham radikal yang mengancam NKRI",
+    "ikon": "🛡️",
+    "warna": "twk",
+    "tersedia": true
+  },
+  {
+    "id": "jkw",
+    "nama": "Jaringan Kerja",
+    "kategori": "TWK",
+    "deskripsi": "Pemahaman tentang jejaring dan kerjasama dalam konteks kebangsaan",
+    "ikon": "🌐",
+    "warna": "twk",
+    "tersedia": true
+  },
+  {
+    "id": "integritas",
+    "nama": "Integritas",
+    "kategori": "TKP",
+    "deskripsi": "Kejujuran, konsistensi nilai, dan tanggung jawab dalam bekerja",
+    "ikon": "✨",
+    "warna": "tkp",
+    "tersedia": true
+  },
+  {
+    "id": "jejaring-kerja",
+    "nama": "Jejaring Kerja",
+    "kategori": "TKP",
+    "deskripsi": "Kemampuan membangun dan memanfaatkan relasi profesional",
+    "ikon": "🤝",
+    "warna": "tkp",
+    "tersedia": true
+  },
+  {
+    "id": "pelayanan-publik",
+    "nama": "Pelayanan Publik",
+    "kategori": "TKP",
+    "deskripsi": "Orientasi melayani masyarakat dengan sepenuh hati",
+    "ikon": "🏢",
+    "warna": "tkp",
+    "tersedia": true
+  },
+  {
+    "id": "figural",
+    "nama": "Figural",
+    "kategori": "TIU",
+    "deskripsi": "Pola dan hubungan antar gambar atau bentuk geometri",
+    "ikon": "🔷",
+    "warna": "tiu",
+    "tersedia": false
+  },
+  {
+    "id": "verbal",
+    "nama": "Kemampuan Verbal",
+    "kategori": "TIU",
+    "deskripsi": "Sinonim, antonim, dan pemahaman bacaan",
+    "ikon": "📝",
+    "warna": "tiu",
+    "tersedia": false
+  },
+  {
+    "id": "bela-negara",
+    "nama": "Bela Negara",
+    "kategori": "TWK",
+    "deskripsi": "Kesadaran dan kesiapan warga negara membela NKRI",
+    "ikon": "🎖️",
+    "warna": "twk",
+    "tersedia": false
+  },
+  {
+    "id": "sejarah-nasional",
+    "nama": "Sejarah Nasional",
+    "kategori": "TWK",
+    "deskripsi": "Peristiwa penting dalam perjalanan sejarah bangsa Indonesia",
+    "ikon": "📜",
+    "warna": "twk",
+    "tersedia": false
+  },
+  {
+    "id": "orientasi-berprestasi",
+    "nama": "Orientasi Berprestasi",
+    "kategori": "TKP",
+    "deskripsi": "Dorongan untuk mencapai hasil terbaik dalam pekerjaan",
+    "ikon": "🏆",
+    "warna": "tkp",
+    "tersedia": false
+  },
+  {
+    "id": "mengendalikan-diri",
+    "nama": "Mengendalikan Diri",
+    "kategori": "TKP",
+    "deskripsi": "Kemampuan mengatur emosi dan perilaku dalam situasi sulit",
+    "ikon": "🧘",
+    "warna": "tkp",
+    "tersedia": false
+  },
+  {
+    "id": "semangat-berprestasi",
+    "nama": "Semangat Berprestasi",
+    "kategori": "TKP",
+    "deskripsi": "Motivasi tinggi untuk terus berkembang dan meningkatkan kemampuan",
+    "ikon": "🚀",
+    "warna": "tkp",
+    "tersedia": false
+  }
+]

@@ -1,0 +1,170 @@
+{
+  "id": "jejaring-kerja",
+  "teori": [
+    {
+      "judul": "Jejaring Kerja dalam TKP",
+      "isi": "Jejaring kerja dalam konteks TKP menguji kemampuan Anda membangun dan memanfaatkan hubungan kerja yang positif, kooperatif, dan berorientasi pada kepentingan bersama."
+    },
+    {
+      "judul": "Komponen Jejaring Kerja",
+      "isi": "1. Membangun relasi: proaktif mengenal rekan dan mitra\n2. Memelihara relasi: konsisten dan dapat diandalkan\n3. Memanfaatkan relasi: menggunakan jaringan untuk tujuan yang tepat\n4. Berkontribusi: memberikan nilai kepada jaringan, bukan hanya mengambil"
+    },
+    {
+      "judul": "Perilaku Jejaring Kerja yang Baik",
+      "isi": "• Aktif berpartisipasi dalam rapat/diskusi\n• Menawarkan bantuan sebelum diminta\n• Berbagi informasi yang relevan\n• Menghargai pendapat orang lain\n• Menindaklanjuti komitmen\n• Memperkenalkan orang-orang yang bisa saling mendukung"
+    }
+  ],
+  "tips": [
+    "Pilih respons yang paling kolaboratif dan proaktif",
+    "Jejaring kerja yang baik = saling menguntungkan, bukan satu arah",
+    "Hindari pilihan yang bersifat kompetitif berlebihan atau merendahkan rekan",
+    "Respons terbaik biasanya yang membangun hubungan, bukan yang menghindarinya"
+  ],
+  "jebakanUmum": [
+    "Memilih tindakan pasif (menunggu diajak, menunggu diminta)",
+    "Mengira memenangkan persaingan = membangun jejaring",
+    "Memilih kepentingan pribadi atas kepentingan tim/jaringan"
+  ],
+  "contohSoal": [
+    {
+      "soal": "Anda baru pindah ke unit kerja baru. Cara terbaik membangun jejaring kerja di lingkungan baru adalah...",
+      "opsi": ["A. Menunggu rekan kerja yang menghampiri Anda", "B. Langsung memperkenalkan diri dan menawarkan bantuan kepada rekan baru", "C. Fokus pada pekerjaan sendiri dulu", "D. Hanya bergaul dengan orang yang setingkat jabatan", "E. Meminta atasan memperkenalkan Anda"],
+      "jawaban": 1,
+      "pembahasan": "Proaktif memperkenalkan diri dan menawarkan bantuan adalah cara terbaik memulai jejaring kerja. Jawaban: B."
+    },
+    {
+      "soal": "Tim Anda kekurangan keahlian untuk proyek mendesak. Langkah terbaik melalui jejaring kerja adalah...",
+      "opsi": ["A. Menolak proyek tersebut", "B. Mengerjakan sendiri meski tidak kompeten", "C. Menghubungi kenalan di instansi/unit lain yang memiliki keahlian tersebut", "D. Meminta perpanjangan waktu terus-menerus", "E. Menyalahkan manajemen karena tidak menyediakan SDM"],
+      "jawaban": 2,
+      "pembahasan": "Memanfaatkan jaringan untuk mendapatkan keahlian yang dibutuhkan adalah inti jejaring kerja yang efektif. Jawaban: C."
+    },
+    {
+      "soal": "Rekan kerja dari divisi lain memberikan informasi berguna untuk proyek Anda meski tidak diminta. Respons terbaik Anda adalah...",
+      "opsi": ["A. Menggunakannya tanpa berterima kasih", "B. Menolak karena tidak diminta", "C. Berterima kasih dan mencari cara untuk membalas kebaikannya", "D. Mempertanyakan motifnya", "E. Melaporkan ke atasan"],
+      "jawaban": 2,
+      "pembahasan": "Menghargai kontribusi dan mencari cara membalas memperkuat jejaring kerja yang saling menguntungkan. Jawaban: C."
+    }
+  ],
+  "bankSoal": [
+    {
+      "id": "jj-001",
+      "soal": "Anda diundang ke seminar nasional terkait bidang kerja Anda. Manfaat terbesar dari perspektif jejaring kerja adalah...",
+      "opsi": ["A. Mendapat makan siang gratis", "B. Bertemu dan bertukar informasi dengan profesional dari berbagai instansi", "C. Libur dari kantor", "D. Mendapatkan sertifikat", "E. Memperpendek jam kerja"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Seminar adalah kesempatan membangun dan memperluas jejaring kerja profesional. Jawaban: B."
+    },
+    {
+      "id": "jj-002",
+      "soal": "Seseorang memiliki jejaring kerja yang baik ketika ia...",
+      "opsi": ["A. Mengenal banyak orang berpengaruh untuk kepentingan pribadi", "B. Memiliki banyak kontak yang saling mendukung untuk tujuan bersama", "C. Selalu meminta bantuan dari orang lain", "D. Tidak pernah menolak permintaan siapapun", "E. Hanya bergaul dengan atasan"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Jejaring kerja yang baik bersifat mutual — saling mendukung untuk tujuan bersama, bukan satu arah. Jawaban: B."
+    },
+    {
+      "id": "jj-003",
+      "soal": "Anda mengetahui informasi lowongan pekerjaan yang cocok untuk rekan kerja Anda. Tindakan terbaik adalah...",
+      "opsi": ["A. Menyimpan informasi untuk diri sendiri", "B. Berbagi informasi tersebut kepada rekan yang cocok", "C. Mendaftar atas nama rekan tanpa memberitahunya", "D. Memberitahunya hanya jika diminta", "E. Meminta imbalan sebelum berbagi info"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Berbagi informasi yang relevan memperkuat jejaring dan mencerminkan kolaborasi yang tulus. Jawaban: B."
+    },
+    {
+      "id": "jj-004",
+      "soal": "Ketika bergabung dengan komunitas profesional online, sikap yang tepat untuk membangun jejaring adalah...",
+      "opsi": ["A. Hanya membaca tanpa berkontribusi", "B. Aktif berbagi pengetahuan dan pengalaman yang bermanfaat", "C. Hanya memposting promosi diri sendiri", "D. Mengkritik pendapat orang lain", "E. Hanya menghubungi orang yang lebih senior"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Berkontribusi aktif dengan berbagi pengetahuan membangun reputasi dan memperluas jejaring. Jawaban: B."
+    },
+    {
+      "id": "jj-005",
+      "soal": "Rekan lama Anda tiba-tiba menghubungi hanya ketika membutuhkan bantuan, tidak pernah di waktu lain. Ini mencerminkan jejaring kerja yang...",
+      "opsi": ["A. Sangat baik", "B. Normal", "C. Kurang sehat — satu arah dan oportunistis", "D. Efisien", "E. Tidak ada masalah"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Jejaring yang sehat bersifat timbal balik dan konsisten, bukan hanya muncul saat membutuhkan. Ini ciri jejaring oportunistis. Jawaban: C."
+    },
+    {
+      "id": "jj-006",
+      "soal": "Cara terbaik mempertahankan jejaring kerja jangka panjang adalah...",
+      "opsi": ["A. Menghubungi hanya saat butuh bantuan", "B. Menjaga komunikasi rutin dan menunjukkan kepedulian", "C. Memberi hadiah mahal secara berkala", "D. Selalu mengiyakan permintaan mereka", "E. Memilih hanya yang berguna secara langsung"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Komunikasi rutin dan kepedulian tulus adalah fondasi jejaring kerja yang bertahan lama. Jawaban: B."
+    },
+    {
+      "id": "jj-007",
+      "soal": "Dalam rapat lintas divisi, Anda memiliki solusi untuk masalah divisi lain. Tindakan Anda...",
+      "opsi": ["A. Diam saja karena itu bukan urusan Anda", "B. Menyampaikan solusi dengan cara yang membantu tanpa terkesan menggurui", "C. Menyampaikannya setelah rapat selesai secara privat", "D. Memanfaatkannya sebagai bahan negosiasi", "E. Menyimpannya untuk keuntungan sendiri"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Berbagi solusi secara konstruktif dalam forum adalah bentuk kontribusi jejaring yang memperkuat hubungan antar divisi. Jawaban: B."
+    },
+    {
+      "id": "jj-008",
+      "soal": "Atasan meminta Anda merekomendasikan nama untuk tim proyek baru. Pilihan berdasarkan jejaring kerja yang baik adalah...",
+      "opsi": ["A. Merekomendasikan teman dekat meski kurang kompeten", "B. Merekomendasikan berdasarkan kompetensi dan rekam jejak kolaborasi yang baik", "C. Tidak merekomendasikan siapapun agar tidak ada konflik", "D. Merekomendasikan orang yang berhutang budi kepada Anda", "E. Merekomendasikan orang paling senior otomatis"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Rekomendasi berbasis kompetensi dan rekam jejak kolaborasi mencerminkan jejaring kerja yang profesional, bukan nepotisme. Jawaban: B."
+    },
+    {
+      "id": "jj-009",
+      "soal": "Anda menghadiri acara networking profesional. Strategi terbaik adalah...",
+      "opsi": ["A. Bicara sebanyak mungkin tentang pencapaian Anda", "B. Mendengarkan dengan aktif dan menunjukkan ketertarikan tulus pada orang lain", "C. Mengumpulkan kartu nama sebanyak mungkin tanpa bicara", "D. Hanya mendekati orang yang terlihat penting", "E. Diam di sudut dan menunggu didekati"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Mendengarkan aktif dan menunjukkan ketertarikan tulus adalah cara terbaik membangun koneksi yang bermakna. Jawaban: B."
+    },
+    {
+      "id": "jj-010",
+      "soal": "Seseorang dalam jejaring Anda sedang menghadapi kesulitan profesional. Respons terbaik Anda...",
+      "opsi": ["A. Menjauh agar tidak terkena dampaknya", "B. Menawarkan bantuan sesuai kemampuan Anda", "C. Memanfaatkan kesulitannya untuk keuntungan sendiri", "D. Mengabaikannya karena itu bukan urusan Anda", "E. Menceritakan kesulitannya ke orang lain"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Menawarkan bantuan saat rekan kesulitan memperkuat ikatan jejaring dan mencerminkan solidaritas profesional. Jawaban: B."
+    },
+    {
+      "id": "jj-011",
+      "soal": "Seseorang baru bergabung di tim Anda. Tindakan terbaik untuk membantu integrasi dan membangun jejaring adalah...",
+      "opsi": ["A. Membiarkannya beradaptasi sendiri", "B. Memperkenalkannya kepada anggota tim lain dan membantu orientasi", "C. Langsung memberi tugas berat untuk mengujinya", "D. Menunggu dia berinisiatif sendiri", "E. Hanya bicara dengannya tentang pekerjaan"],
+      "jawaban": 1,
+      "tingkat": "mudah",
+      "pembahasan": "Memperkenalkan dan membantu orientasi adalah tindakan proaktif yang membangun jejaring dari hari pertama. Jawaban: B."
+    },
+    {
+      "id": "jj-012",
+      "soal": "Konflik kepentingan dalam jejaring kerja paling baik diselesaikan dengan...",
+      "opsi": ["A. Mengakhiri hubungan profesional tersebut", "B. Pura-pura tidak ada konflik", "C. Dialog terbuka dan mencari solusi yang menguntungkan semua pihak", "D. Meminta pihak ketiga memutuskan", "E. Memenangkan konflik dengan cara apapun"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Dialog dan solusi win-win menjaga keutuhan jejaring sambil menyelesaikan masalah. Jawaban: C."
+    },
+    {
+      "id": "jj-013",
+      "soal": "Jejaring kerja yang sehat dalam organisasi berdampak pada...",
+      "opsi": ["A. Meningkatnya persaingan tidak sehat", "B. Menurunnya produktivitas karena terlalu banyak hubungan", "C. Meningkatnya kolaborasi, inovasi, dan kepuasan kerja", "D. Berkurangnya hierarki secara berlebihan", "E. Menurunnya kepatuhan terhadap aturan"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Jejaring kerja yang sehat mendorong kolaborasi dan inovasi, dua faktor utama produktivitas organisasi. Jawaban: C."
+    },
+    {
+      "id": "jj-014",
+      "soal": "Anda mendapat pujian atas proyek yang sebenarnya dikerjakan bersama tim. Respons berintegritas dan membangun jejaring adalah...",
+      "opsi": ["A. Menerima pujian sepenuhnya", "B. Menolak pujian secara total", "C. Menerima dan langsung mengakui kontribusi tim", "D. Diam saja", "E. Meminta tim tidak mempermasalahkannya"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Mengakui kontribusi tim memperkuat kepercayaan dan jejaring — orang akan lebih mau bekerja sama dengan Anda ke depannya. Jawaban: C."
+    },
+    {
+      "id": "jj-015",
+      "soal": "Ketika Anda tidak dapat memenuhi janji kepada rekan jejaring, tindakan terbaik adalah...",
+      "opsi": ["A. Diam dan berharap mereka lupa", "B. Memberi alasan yang dibuat-buat", "C. Menghubungi lebih awal, menjelaskan situasi, dan menawarkan alternatif", "D. Menyalahkan situasi di luar kendali", "E. Memutus kontak sementara"],
+      "jawaban": 2,
+      "tingkat": "sedang",
+      "pembahasan": "Komunikasi proaktif saat tidak bisa menepati janji menjaga kepercayaan dan menyelamatkan hubungan profesional. Jawaban: C."
+    }
+  ]
+}

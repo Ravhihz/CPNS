@@ -1,0 +1,171 @@
+{
+  "id": "logika-analitik",
+  "teori": [
+    {
+      "judul": "Apa itu Logika Analitik?",
+      "isi": "Logika Analitik menguji kemampuan menganalisis sekumpulan kondisi/syarat, lalu menarik kesimpulan yang valid. Soal biasanya berupa skenario dengan beberapa aturan, diikuti beberapa pertanyaan."
+    },
+    {
+      "judul": "Jenis Soal Logika Analitik",
+      "isi": "1. Urutan/Peringkat: Siapa di posisi berapa?\n2. Pengelompokan: Siapa masuk kelompok mana?\n3. Jadwal/Penugasan: Siapa mengerjakan apa?\n4. Peta/Posisi: Siapa ada di mana?\n5. Seleksi: Siapa yang terpilih/tidak terpilih?"
+    },
+    {
+      "judul": "Teknik Mengerjakan",
+      "isi": "1. Baca semua syarat terlebih dahulu\n2. Identifikasi syarat yang paling membatasi (paling sedikit kemungkinan)\n3. Buat tabel atau diagram\n4. Gunakan eliminasi — coret pilihan yang bertentangan dengan syarat\n5. Coba-substitusi jika perlu"
+    }
+  ],
+  "tips": [
+    "Buat tabel/grid sebelum menjawab, jangan langsung ke opsi jawaban",
+    "Mulai dari syarat yang paling rigid (misalnya 'A selalu di posisi 1')",
+    "Jika soal bilang 'mungkin', berarti ada minimal satu kasus valid; jika 'pasti', berlaku untuk semua kasus",
+    "Tandai syarat negatif ('X tidak bisa berdampingan dengan Y') dengan warna berbeda",
+    "Jawab pertanyaan termudah dulu untuk menambah informasi"
+  ],
+  "jebakanUmum": [
+    "Mengabaikan salah satu syarat dan langsung menjawab",
+    "Bingung antara 'mungkin benar' vs 'pasti benar'",
+    "Tidak memeriksa apakah jawaban melanggar syarat yang lain"
+  ],
+  "contohSoal": [
+    {
+      "soal": "Lima orang (A, B, C, D, E) duduk berjajar. Syarat:\n- A tidak duduk di ujung\n- B duduk di sebelah C\n- D duduk di posisi 1\n\nSiapa yang mungkin duduk di posisi 5?",
+      "opsi": ["A. A", "B. B", "C. C", "D. D", "E. E"],
+      "jawaban": 4,
+      "pembahasan": "D di posisi 1. A tidak di ujung (bukan posisi 1 atau 5). B harus berdampingan dengan C (keduanya di tengah). Posisi 5 hanya bisa E. Jawaban: E."
+    },
+    {
+      "soal": "Tiga warna (Merah, Biru, Hijau) untuk tiga kotak (1, 2, 3).\n- Merah tidak di kotak 1\n- Biru di kotak yang lebih besar dari Hijau\n\nHijau ada di kotak berapa?",
+      "opsi": ["A. Kotak 1 saja", "B. Kotak 2 saja", "C. Kotak 3 saja", "D. Kotak 1 atau 2", "E. Kotak 2 atau 3"],
+      "jawaban": 0,
+      "pembahasan": "Biru > Hijau (posisinya). Jika Hijau di kotak 2, Biru di kotak 3, Merah di kotak 1 — tapi Merah tidak boleh di kotak 1. Jadi Hijau harus di kotak 1, Biru di 2 atau 3, Merah di sisanya. Jawaban: A."
+    },
+    {
+      "soal": "Rapat dihadiri A, B, C, D.\n- Jika A hadir, maka B hadir\n- C tidak hadir jika B hadir\n- D selalu hadir\n\nJika A hadir, siapa saja yang hadir?",
+      "opsi": ["A. A, B, D", "B. A, B, C, D", "C. A, C, D", "D. B, C, D", "E. Hanya D"],
+      "jawaban": 0,
+      "pembahasan": "A hadir → B hadir (syarat 1). B hadir → C tidak hadir (syarat 2). D selalu hadir. Jadi: A, B, D hadir; C tidak hadir. Jawaban: A."
+    }
+  ],
+  "bankSoal": [
+    {
+      "id": "la-001",
+      "soal": "Lima buku (P, Q, R, S, T) disusun di rak dari kiri ke kanan.\n- P di sebelah kiri Q\n- R di posisi ke-3\n- T di posisi ke-5\n- S tidak di posisi 1\n\nBuku mana yang paling mungkin di posisi ke-1?",
+      "opsi": ["A. P", "B. Q", "C. R", "D. S", "E. T"],
+      "jawaban": 0,
+      "tingkat": "sedang",
+      "pembahasan": "T di 5, R di 3, S tidak di 1. P harus di kiri Q. Kemungkinan: P di 1, Q di 2 atau lebih. Jawaban: A."
+    },
+    {
+      "id": "la-002",
+      "soal": "A lebih tinggi dari B. C lebih pendek dari D. D lebih pendek dari A. B lebih tinggi dari C.\nUrutan dari tertinggi ke terpendek...",
+      "opsi": ["A. A, B, D, C", "B. A, D, B, C", "C. A, B, C, D", "D. D, A, B, C", "E. Tidak dapat ditentukan"],
+      "jawaban": 0,
+      "tingkat": "sedang",
+      "pembahasan": "A > B, A > D > C, B > C. Hubungan B dan D: tidak eksplisit tapi B > C dan D > C. Kemungkinan: A > B > D > C. Jawaban: A."
+    },
+    {
+      "id": "la-003",
+      "soal": "Tiga tim (Merah, Biru, Kuning) bermain turnamen.\n- Merah mengalahkan Biru\n- Kuning tidak kalah dari Merah\n\nUrutan dari juara ke terbawah adalah...",
+      "opsi": ["A. Merah, Biru, Kuning", "B. Kuning, Merah, Biru", "C. Biru, Kuning, Merah", "D. Merah, Kuning, Biru", "E. Tidak dapat ditentukan"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Merah > Biru. Kuning ≥ Merah. Maka Kuning ≥ Merah > Biru. Urutan: Kuning, Merah, Biru. Jawaban: B."
+    },
+    {
+      "id": "la-004",
+      "soal": "Seseorang memilih 3 dari 5 mata pelajaran (Mat, IPA, IPS, Bhs, Seni).\n- Jika memilih Mat, harus memilih IPA\n- Tidak boleh memilih IPS dan Seni sekaligus\n- Bhs wajib dipilih\n\nKombinasi yang valid adalah...",
+      "opsi": ["A. Bhs, IPS, Seni", "B. Bhs, Mat, IPA", "C. Mat, IPA, IPS", "D. IPS, Seni, Bhs", "E. Mat, Bhs, Seni"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Bhs wajib. A: IPS+Seni melanggar syarat. B: Bhs+Mat+IPA — Mat dipilih maka IPA harus ada ✓. C: tanpa Bhs invalid. D: IPS+Seni invalid. E: Mat tanpa IPA invalid. Jawaban: B."
+    },
+    {
+      "id": "la-005",
+      "soal": "Jika hari ini Senin, maka besok ada rapat.\nJika ada rapat, maka Pak Hasan hadir.\nHari ini Selasa.\nKesimpulan: ...",
+      "opsi": ["A. Pak Hasan hadir hari ini", "B. Pak Hasan tidak hadir hari ini", "C. Ada rapat hari ini", "D. Besok ada rapat", "E. Tidak dapat disimpulkan"],
+      "jawaban": 4,
+      "tingkat": "sedang",
+      "pembahasan": "Hari ini Selasa (bukan Senin) → syarat pertama tidak terpenuhi → tidak bisa disimpulkan apakah ada rapat. Tidak dapat disimpulkan. Jawaban: E."
+    },
+    {
+      "id": "la-006",
+      "soal": "Empat orang duduk melingkar: W, X, Y, Z.\n- W duduk berhadapan dengan Y\n- X duduk di kanan W\n\nSiapa yang duduk di kiri X?",
+      "opsi": ["A. W", "B. Y", "C. Z", "D. X sendiri", "E. Tidak dapat ditentukan"],
+      "jawaban": 0,
+      "tingkat": "mudah",
+      "pembahasan": "Lingkaran 4 orang. W berhadapan Y. X di kanan W → urutan searah jarum jam: W, X, Y, Z. Di kiri X adalah W. Jawaban: A."
+    },
+    {
+      "id": "la-007",
+      "soal": "Syarat meminjam buku: harus punya kartu anggota DAN sudah lunas iuran.\nFajar punya kartu anggota tapi belum lunas iuran.\nApakah Fajar bisa meminjam buku?",
+      "opsi": ["A. Ya, karena punya kartu anggota", "B. Ya, karena hampir memenuhi syarat", "C. Tidak, karena belum lunas iuran", "D. Tergantung kebijakan perpustakaan", "E. Tidak dapat ditentukan"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "Syarat AND: harus keduanya terpenuhi. Fajar belum lunas → syarat tidak terpenuhi → tidak bisa pinjam. Jawaban: C."
+    },
+    {
+      "id": "la-008",
+      "soal": "P lebih berat dari Q. R lebih ringan dari S. S lebih ringan dari P.\nSiapa yang paling ringan?",
+      "opsi": ["A. P", "B. Q", "C. R", "D. S", "E. Tidak dapat ditentukan antara Q dan R"],
+      "jawaban": 4,
+      "tingkat": "sedang",
+      "pembahasan": "P > Q, P > S > R. Posisi Q vs R tidak diketahui pasti. Tidak dapat ditentukan pasti siapa yang paling ringan. Jawaban: E."
+    },
+    {
+      "id": "la-009",
+      "soal": "Terdapat 4 lampu: merah, kuning, hijau, biru.\n- Merah menyala jika kuning menyala\n- Biru tidak menyala jika merah menyala\n- Hijau selalu menyala\n\nJika kuning menyala, lampu apa saja yang menyala?",
+      "opsi": ["A. Kuning, Merah, Hijau", "B. Kuning, Merah, Hijau, Biru", "C. Hanya Hijau", "D. Hijau dan Biru", "E. Semua menyala"],
+      "jawaban": 0,
+      "tingkat": "sedang",
+      "pembahasan": "Kuning menyala → Merah menyala. Merah menyala → Biru tidak menyala. Hijau selalu menyala. Jadi: Kuning, Merah, Hijau. Jawaban: A."
+    },
+    {
+      "id": "la-010",
+      "soal": "Sebuah panitia 3 orang dari 6 kandidat: A, B, C, D, E, F.\n- A dan B tidak boleh bersama\n- C wajib masuk\n- Jika D masuk, E tidak boleh masuk\n\nKombinasi C, A, D — valid?",
+      "opsi": ["A. Valid", "B. Tidak valid karena A dan D konflik", "C. Tidak valid karena D butuh E", "D. Tidak valid karena C dan A konflik", "E. Tidak dapat ditentukan"],
+      "jawaban": 0,
+      "tingkat": "sedang",
+      "pembahasan": "C masuk ✓. A dan B tidak bersama — B tidak ada ✓. D masuk → E tidak ada ✓. Kombinasi C, A, D valid. Jawaban: A."
+    },
+    {
+      "id": "la-011",
+      "soal": "Jika seseorang rajin belajar, ia lulus ujian.\nJika ia lulus ujian, ia mendapat pekerjaan.\nBudi tidak mendapat pekerjaan.\nKesimpulan: ...",
+      "opsi": ["A. Budi rajin belajar", "B. Budi tidak rajin belajar", "C. Budi lulus ujian", "D. Budi pemalas", "E. Tidak dapat disimpulkan"],
+      "jawaban": 1,
+      "tingkat": "sedang",
+      "pembahasan": "Kontraposisi berantai: tidak dapat pekerjaan → tidak lulus → tidak rajin. Budi tidak dapat pekerjaan → tidak rajin. Jawaban: B."
+    },
+    {
+      "id": "la-012",
+      "soal": "Lima siswa berlomba: P menang atas Q, R menang atas S, P kalah dari T, Q menang atas S.\nSiapa yang pasti bukan juara 1?",
+      "opsi": ["A. T", "B. P", "C. Q", "D. S", "E. R"],
+      "jawaban": 3,
+      "tingkat": "sedang",
+      "pembahasan": "S kalah dari R dan Q. S pasti bukan juara 1. Jawaban: D."
+    },
+    {
+      "id": "la-013",
+      "soal": "Di restoran ada 3 meja (1, 2, 3) dan 3 pasangan tamu (A, B, C).\n- A tidak di meja 1\n- B di meja nomor lebih kecil dari C\n\nJika B di meja 2, C di meja...",
+      "opsi": ["A. Meja 1", "B. Meja 2", "C. Meja 3", "D. Meja 1 atau 2", "E. Tidak dapat ditentukan"],
+      "jawaban": 2,
+      "tingkat": "mudah",
+      "pembahasan": "B di meja 2, C harus di meja lebih besar dari B (> 2). C di meja 3. Jawaban: C."
+    },
+    {
+      "id": "la-014",
+      "soal": "Enam orang berbaris: 1 guru, 2 dokter, 3 polisi.\n- Polisi selalu di posisi genap\n- Guru tidak di posisi 1 dan 6\n\nGuru bisa di posisi berapa?",
+      "opsi": ["A. 1, 3, 5", "B. 2, 4, 6", "C. 2, 4", "D. 3, 5", "E. 2, 3, 4, 5"],
+      "jawaban": 3,
+      "tingkat": "sulit",
+      "pembahasan": "Polisi di posisi genap (2, 4, 6). Guru tidak di 1 dan 6. Posisi genap untuk polisi. Jadi guru di posisi ganjil yang tersisa: 3 atau 5. Jawaban: D."
+    },
+    {
+      "id": "la-015",
+      "soal": "P, Q, R, S, T mengantri. Syarat:\n- P tidak di belakang Q\n- R tepat di depan S\n- T di posisi pertama\n\nUrutan yang valid adalah...",
+      "opsi": ["A. T, P, R, S, Q", "B. T, Q, P, R, S", "C. T, R, S, P, Q", "D. T, P, Q, R, S", "E. T, R, P, S, Q"],
+      "jawaban": 0,
+      "tingkat": "sedang",
+      "pembahasan": "T di posisi 1 ✓. R tepat di depan S → R, S berurutan. P tidak di belakang Q → P sebelum Q. Periksa: T, P, R, S, Q → T di 1 ✓, R di 3, S di 4 (R tepat depan S ✓), P di 2 sebelum Q di 5 ✓. Jawaban: A."
+    }
+  ]
+}
