@@ -118,7 +118,6 @@ export const useTryOutStore = create<TryOutStore>((set, get) => ({
 
     const skor = hitungSkor(soalResults)
     const passingStatus = cekPassing(skor)
-    const durasi = durasiMaksimal - waktuTersisa
 
     const session: TryOutSession = {
       id: sessionId!,

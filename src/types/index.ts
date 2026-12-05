@@ -108,8 +108,8 @@ export interface TryOutState {
   soalList: ActiveSoal[]
   jawabanMap: Record<string, number | null>  // soalId → index pilihan
   soalAktifIndex: number
-  waktuTersisa: number     // detik
-  durasiMaksimal: number
+  waktuBerjalan: number    // detik sejak mulai (naik)
+  referensiDurasi: number  // standar waktu ujian untuk perbandingan
   sedangBerjalan: boolean
 }
 
